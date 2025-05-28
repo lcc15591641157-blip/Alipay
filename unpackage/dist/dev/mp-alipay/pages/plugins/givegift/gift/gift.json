@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-panel-content": "/components/panel-content/panel-content",
+    "component-payment": "/components/payment/payment",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-popup": "/components/popup/popup"
+  }
+}

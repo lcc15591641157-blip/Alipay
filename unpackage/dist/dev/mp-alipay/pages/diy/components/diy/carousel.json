@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "image-empty": "/pages/diy/components/diy/modules/image-empty"
+  }
+}

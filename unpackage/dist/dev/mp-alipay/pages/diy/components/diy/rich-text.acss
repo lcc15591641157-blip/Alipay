@@ -1,0 +1,7 @@
+
+.diy-rich-text {
+}
+.diy-rich-text video {
+    width: 100%;
+}
+

@@ -1,0 +1,19 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "mp-html": "/uni_modules/mp-html/components/mp-html/mp-html",
+    "component-common": "/components/common/common",
+    "component-nav-back": "/components/nav-back/nav-back",
+    "component-goods-buy": "/components/goods-buy/goods-buy",
+    "component-no-data": "/components/no-data/no-data",
+    "component-search": "/components/search/search",
+    "component-badge": "/components/badge/badge",
+    "component-popup": "/components/popup/popup",
+    "component-realstore-cart": "/components/realstore-cart/realstore-cart",
+    "component-share-popup": "/components/share-popup/share-popup"
+  }
+}

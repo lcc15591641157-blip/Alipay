@@ -1,0 +1,247 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**
+ * 按钮
+ */
+.quick-movable-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: transparent;
+    pointer-events: none;
+    z-index: 2;
+}
+.quick-event-submit {
+    pointer-events: auto;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.quick-event-submit .image {
+    width: 50px !important;
+    height: 50px !important;
+    display: block;
+    position: relative;
+    z-index: 10;
+    border-radius: 100%;
+    box-shadow: 0 0 6rpx 10rpx rgba(89, 181, 255, 15%);
+    background: #59b5ff;
+}
+/**
+ * 弹窗
+ */
+.nav-popup-container {
+    padding: 20rpx 10rpx 0 10rpx;
+    background: #fff;
+}
+.nav-popup-container .close {
+    position: absolute;
+    top: 20rpx;
+    right: 20rpx;
+    z-index: 2;
+}
+.nav-popup-content {
+    max-height: 80vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    padding-bottom: 20rpx;
+}
+/**
+ * 内容
+ */
+.nav-data-list {
+    overflow: hidden;
+    background: #fff;
+}
+.nav-data-list .item {
+    width: calc(25% - 60rpx);
+    float: left;
+    padding: 30rpx;
+}
+.nav-data-list .item-content {
+    border-radius: 50%;
+    padding: 20rpx;
+    text-align: center;
+    margin: 0 auto;
+    box-shadow: 0 2px 12px rgb(226 226 226 / 95%);
+}
+.nav-data-list .item-content,
+.nav-data-list .item .image {
+    width: 70rpx !important;
+    height: 70rpx !important;
+}
+.nav-data-list .item .item-exposed {
+    padding: 0;
+    box-shadow: none;
+}
+.nav-data-list .item .item-exposed,
+.nav-data-list .item .item-exposed .image {
+    width: 110rpx !important;
+    height: 110rpx !important;
+}
+.nav-data-list .item .title {
+    margin-top: 10rpx;
+    font-size: 28rpx !important;
+    text-align: center;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    max-width: 100%;
+}
+

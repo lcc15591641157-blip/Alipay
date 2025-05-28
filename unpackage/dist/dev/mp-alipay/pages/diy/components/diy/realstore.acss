@@ -1,0 +1,9 @@
+.gap-10.data-v-4a8793ba {
+  gap: 20rpx;
+}
+.gap-2.data-v-4a8793ba {
+  gap: 4rpx;
+}
+.gap-3.data-v-4a8793ba {
+  gap: 6rpx;
+}

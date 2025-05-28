@@ -1,0 +1,14 @@
+.tabs-container.data-v-6f98e70e {
+  z-index: 11;
+}
+.tabs-container .tabs-top.data-v-6f98e70e {
+  position: fixed;
+  left: 0;
+  right: 0;
+  max-width: 100%;
+}
+@media only screen and (min-width: 1600rpx) {
+.tabs-container .tabs-top.data-v-6f98e70e {
+    left: calc(50% - 400px) !important;
+}
+}

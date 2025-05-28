@@ -1,0 +1,103 @@
+
+.plugins-realstore-cart-mask,
+.plugins-realstore-buy-type-mask {
+    left: 0;
+    top: 0;
+    background: rgb(0, 0, 0, 0.6);
+    z-index: 5;
+}
+.plugins-realstore-cart-content,
+.plugins-realstore-buy-type-choice {
+    left: 0;
+    bottom: 0;
+    z-index: 6;
+}
+/**
+ * 购物车列表
+ */
+.plugins-realstore-cart-content .cart-list {
+    max-height: 60vh;
+}
+.plugins-realstore-cart-content .cart-list .goods-img {
+    width: 120rpx;
+    height: 120rpx !important;
+}
+.plugins-realstore-cart-content .cart-list .goods-base {
+    width: calc(100% - 140rpx);
+}
+.plugins-realstore-cart-content .cart-list .goods-base-content {
+    min-height: 60rpx;
+}
+.plugins-realstore-cart-content .cart-list .goods-base .buy-number {
+    min-width: 32rpx;
+}
+/**
+ * 底部导航
+ */
+.plugins-realstore-cart-botton-nav {
+    width: calc(100% - 40rpx);
+    left: auto;
+    bottom: 20rpx;
+    z-index: 2;
+    margin-left: 20rpx;
+    box-shadow: 0rpx 4rpx 8rpx 0px rgba(0, 0, 0, 0.16);
+}
+.plugins-realstore-cart-botton-nav .cart-icon-total .badge-icon {
+    top: -20rpx;
+    right: -2rpx;
+}
+.plugins-realstore-cart-botton-nav .btn {
+    min-width: 160rpx;
+    line-height: 70rpx;
+    height: 70rpx;
+    padding: 0 38rpx;
+    border: 0;
+}
+/**
+ * 弹窗下单类型选择
+ */
+.plugins-realstore-buy-type-mask {
+    z-index: 10;
+}
+.plugins-realstore-buy-type-choice {
+    z-index: 11;
+    width: calc(100% - 240rpx);
+    left: 50%;
+    top: 50%;
+    height: -webkit-max-content;
+    height: max-content;
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+}
+.plugins-realstore-buy-type-choice .item {
+    height: 112rpx;
+    line-height: 112rpx;
+}
+.plugins-realstore-buy-type-choice .item .scan-item,
+.plugins-realstore-buy-type-choice .item-content-0 {
+    background: #E8FFF2;
+}
+.plugins-realstore-buy-type-choice .item-content-1 {
+    background: #FFF9DC;
+}
+.plugins-realstore-buy-type-choice .item-content-2 {
+    background: #FFE8DC;
+}
+.plugins-realstore-buy-type-choice .item-content-3 {
+    background: #EDF9FF;
+}
+.plugins-realstore-buy-type-choice .item-content .left-icon {
+    width: 68rpx;
+    height: 68rpx;
+}
+.plugins-realstore-buy-type-choice .item:not(:last-child) {
+    margin-bottom: 32rpx;
+}
+.plugins-realstore-buy-type-choice .item-content-0 {
+    width: calc(100% - 190rpx);
+}
+.plugins-realstore-buy-type-choice .item .scan-item {
+    width: 120rpx;
+}
+
+

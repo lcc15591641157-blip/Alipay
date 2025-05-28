@@ -1,0 +1,42 @@
+
+@-webkit-keyframes moveY {
+to {
+        -webkit-transform: translateY(var(--y));
+                transform: translateY(var(--y));
+}
+}
+@keyframes moveY {
+to {
+        -webkit-transform: translateY(var(--y));
+                transform: translateY(var(--y));
+}
+}
+@-webkit-keyframes moveX {
+to {
+        -webkit-transform: translateX(var(--x));
+                transform: translateX(var(--x));
+}
+}
+@keyframes moveX {
+to {
+        -webkit-transform: translateX(var(--x));
+                transform: translateX(var(--x));
+}
+}
+.cart-para-curve-container {
+    width: 60rpx;
+    height: 60rpx;
+    z-index: 10;
+    left: var(--left);
+    top: var(--top);
+    --duration: 0.5s;
+    -webkit-animation: moveY var(--duration) cubic-bezier(0.5, -0.25, 1, 1);
+            animation: moveY var(--duration) cubic-bezier(0.5, -0.25, 1, 1);
+}
+.cart-para-curve-container .cart-para-curve-icon {
+    max-width: 100%;
+    max-height: 100%;
+    -webkit-animation: moveX var(--duration) linear;
+            animation: moveX var(--duration) linear;
+}
+

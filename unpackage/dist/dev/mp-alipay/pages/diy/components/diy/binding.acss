@@ -1,0 +1,29 @@
+@charset "UTF-8";
+.gap-6.data-v-4791f8b6 {
+  gap: 12rpx;
+}
+.gap-3.data-v-4791f8b6 {
+  gap: 6rpx;
+}
+.show-goods.data-v-4791f8b6 {
+  height: 100%;
+  -webkit-transform: scale(1);
+          transform: scale(1);
+  /* 初始缩放比例 */
+  opacity: 1;
+  transition: height 0.4s linear, opacity 0.6s linear, -webkit-transform 0.6s linear;
+  transition: height 0.4s linear, transform 0.6s linear, opacity 0.6s linear;
+  transition: height 0.4s linear, transform 0.6s linear, opacity 0.6s linear, -webkit-transform 0.6s linear;
+  /* 同时控制缩放, 透明度, 高度 */
+}
+.hidden-goods.data-v-4791f8b6 {
+  height: 0rpx;
+  -webkit-transform: scale(0);
+          transform: scale(0);
+  /* 初始缩放比例 */
+  opacity: 0;
+  transition: height 0.3s linear, opacity 0.6s linear, -webkit-transform 0.6s linear;
+  transition: height 0.3s linear, transform 0.6s linear, opacity 0.6s linear;
+  transition: height 0.3s linear, transform 0.6s linear, opacity 0.6s linear, -webkit-transform 0.6s linear;
+  /* 同时控制缩放, 透明度, 高度 */
+}

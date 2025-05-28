@@ -1,0 +1,10 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "transparentTitle": "always",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-cart": "/components/cart/cart"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-nav-back": "/components/nav-back/nav-back",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-goods-list": "/components/goods-list/goods-list",
+    "component-popup": "/components/popup/popup",
+    "component-title": "/components/title/title",
+    "component-share-popup": "/components/share-popup/share-popup"
+  }
+}

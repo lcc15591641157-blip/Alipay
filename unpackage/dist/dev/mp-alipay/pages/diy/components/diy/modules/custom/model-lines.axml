@@ -1,0 +1,1 @@
+<block a:if="{{is_show}}"><view style="{{(border_style)}}" class="data-v-5d850755"></view></block>

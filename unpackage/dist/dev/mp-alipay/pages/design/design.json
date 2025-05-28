@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "component-layout": "/pages/design/components/layout/layout",
+    "component-common": "/components/common/common",
+    "component-search": "/components/search/search",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line"
+  }
+}

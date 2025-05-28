@@ -1,0 +1,52 @@
+
+.plugins-magic-content .hot-list.data-v-2d90cf20 {
+    gap: 10rpx 0;
+}
+.plugins-magic-content .hot-list > .flex-width-half.data-v-2d90cf20 {
+    margin-bottom: 0;
+}
+.plugins-magic-content .hot-list > .flex-width-half.data-v-2d90cf20:nth-last-of-type(1),
+.plugins-magic-content .hot-list > .flex-width-half.data-v-2d90cf20:nth-last-of-type(2) {
+    margin-bottom: 0;
+}
+.plugins-magic-content .hot-list > .flex-width-half.data-v-2d90cf20:nth-child(even) {
+    position: relative;
+}
+.plugins-magic-content .hot-list > .flex-width-half.data-v-2d90cf20:nth-child(even)::before {
+    content: '';
+    height: 80%;
+    width: 2rpx;
+    border-left: 2rpx solid rgb(232 232 232 / 28%);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+.plugins-magic-content .hot-list.is-text-white > .flex-width-half.data-v-2d90cf20:nth-child(even)::before {
+    border-left: 2rpx solid rgb(255 245 245 / 9%);
+}
+.plugins-magic-content .hot-list .swiper-list.data-v-2d90cf20 {
+    height: 216rpx;
+}
+.plugins-magic-content .hot-list .swiper-list .swiper-item.data-v-2d90cf20 {
+    margin-top: 16rpx;
+}
+.plugins-magic-content .hot-list .swiper-list .swiper-img.data-v-2d90cf20 {
+    height: 140rpx !important;
+}
+.plugins-magic-content .hot-go.data-v-2d90cf20 {
+    height: 34rpx;
+    line-height: 34rpx;
+}
+/**
+ * 切换滚动、切换九宫格、切换滚动
+ */
+.plugins-magic-content .switch-tabs-item-list > .scroll-view-horizontal.data-v-2d90cf20 {
+    padding-right: 140rpx;
+}
+.plugins-magic-content .switch-tabs-item-list .switch-tabs-item-icon.data-v-2d90cf20 {
+    width: 32rpx !important;
+    height: 32rpx !important;
+}
+

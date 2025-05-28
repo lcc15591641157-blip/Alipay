@@ -1,0 +1,442 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**
+* 搜索
+*/
+.search.data-v-683322e1 {
+    border: 2rpx solid;
+    padding: 2rpx;
+}
+.search button.data-v-683322e1 {
+    width: 140rpx;
+    height: 56rpx;
+    line-height: 56rpx;
+    padding: 0;
+}
+.search input.data-v-683322e1 {
+    height: 56rpx;
+    line-height: 56rpx;
+}
+.search-btn.data-v-683322e1 {
+    width: 148rpx;
+}
+.search-btn button.data-v-683322e1 {
+    width: 100%;
+    padding: 0;
+    height: 64rpx;
+    line-height: 64rpx;
+}
+/**
+* 头部
+*/
+.header.data-v-683322e1 {
+    padding: 20rpx 24rpx;
+    font-size: 24rpx;
+}
+.shop-logo.data-v-683322e1 {
+    width: 90rpx;
+}
+.base-bottom image.data-v-683322e1 {
+    width: 28rpx;
+    height: 28rpx;
+}
+.header .base.data-v-683322e1 {
+    width: calc(100% - 110rpx);
+}
+.shop-title.data-v-683322e1 {
+    line-height: 40rpx;
+}
+/**
+* 导航
+*/
+.nav .nav-scroll.data-v-683322e1 {
+    float: right;
+    width: calc(100% - 172rpx);
+}
+.nav .nav-scroll .item.par.data-v-683322e1 {
+    height: 56rpx;
+    line-height: 56rpx;
+    white-space: nowrap;
+}
+.nav .item.data-v-683322e1 {
+    padding: 0 20rpx;
+}
+.nav-shop-category.data-v-683322e1 {
+    padding-right: 32rpx !important;
+    background-size: 28rpx 28rpx;
+    height: 56rpx;
+    line-height: 56rpx;
+}
+.nav .nav-items.data-v-683322e1 {
+    left: calc(50% - 212rpx);
+    top: 322rpx;
+    z-index: 1;
+    border-radius: 0 0 8rpx 8rpx;
+    box-shadow: 0 12rpx 12rpx rgb(0 0 0 / 10%);
+}
+.nav .nav-items .item.data-v-683322e1 {
+    padding: 20rpx;
+}
+/**
+* 导航商品分类
+*/
+.nav-category.data-v-683322e1 {
+    z-index: 1;
+    box-shadow: 0 12rpx 12rpx rgb(0 0 0 / 10%);
+    border-bottom-right-radius: 8rpx;
+    margin-top: 70rpx;
+}
+.nav-category .category-scroll.data-v-683322e1 {
+    max-height: 600rpx;
+}
+.nav-category .item.data-v-683322e1 {
+    padding: 20rpx 30rpx;
+}
+/**
+* 商品分类切换
+*/
+.shop-category-list .item.data-v-683322e1 {
+    margin: 20rpx 0;
+}
+.shop-category-list .item.data-v-683322e1 {
+    margin-left: 20rpx;
+}
+.shop-category-list .item.data-v-683322e1:last-child {
+    margin-right: 20rpx;
+}
+

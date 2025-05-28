@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-choice-location": "/components/choice-location/choice-location"
+  }
+}

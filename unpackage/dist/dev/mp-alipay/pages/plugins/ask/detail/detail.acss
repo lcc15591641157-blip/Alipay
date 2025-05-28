@@ -1,0 +1,43 @@
+.admin-img.data-v-008d023e {
+    width: 68rpx;
+    height: 68rpx !important;
+}
+
+/**
+ * 商品链接
+ */
+.goods-link .img.data-v-008d023e {
+    width: 80rpx;
+    height: 80rpx;
+}
+.goods-link .title.data-v-008d023e {
+    min-height: 40rpx;
+    line-height: 40rpx;
+}
+
+/**
+ * 猜你喜欢
+ */
+.guess-like.data-v-008d023e {
+    position: relative;
+    text-align: center;
+    display: inline-block;
+}
+.guess-like.data-v-008d023e::before,
+.guess-like.data-v-008d023e::after {
+    content: "";
+    width: 76px;
+    height: 1px;
+    background: #dddddd;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+.guess-like.data-v-008d023e::before {
+    left: calc(100% + 20rpx);
+}
+.guess-like.data-v-008d023e::after {
+    right: calc(100% + 20rpx);
+}
+

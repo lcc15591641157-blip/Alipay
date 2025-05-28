@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "sp-editor": "/uni_modules/sp-editor/components/sp-editor/sp-editor",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-upload": "/components/upload/upload",
+    "component-no-data": "/components/no-data/no-data"
+  }
+}

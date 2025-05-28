@@ -1,0 +1,67 @@
+
+.plugins-binding-data-list .item .images.data-v-40bf3588 {
+    width: 256rpx;
+    height: 256rpx !important;
+}
+.plugins-binding-data-list .item .base-right .discount-icon.data-v-40bf3588 {
+    border-top-right-radius: 30rpx;
+    border-bottom-left-radius: 30rpx;
+    background-image: linear-gradient(45deg, #a3f9a3, #248828, #8bc34a, #d2374c, #9c27b0);
+    background-size: 400%;
+    -webkit-animation: gradient-data-v-40bf3588 5s ease infinite;
+            animation: gradient-data-v-40bf3588 5s ease infinite;
+    padding: 0 16rpx;
+}
+.plugins-binding-data-list .item .buy-submit.data-v-40bf3588 {
+    padding: 0 20rpx;
+    height: 46rpx;
+    line-height: 44rpx;
+}
+.plugins-binding-data-list .item .binding-goods-list.data-v-40bf3588 {
+    background: #f8f8f8;
+    transition: height 0.25s ease-in-out;
+}
+.plugins-binding-data-list .item .binding-goods-list .goods-item.data-v-40bf3588 {
+    width: calc(50% - 15rpx);
+    height: 102rpx;
+}
+.plugins-binding-data-list .item .binding-goods-list .goods-item.data-v-40bf3588:nth-child(odd) {
+    float: left;
+}
+.plugins-binding-data-list .item .binding-goods-list .goods-item.data-v-40bf3588:nth-child(even) {
+    float: right;
+}
+.plugins-binding-data-list .item .binding-goods-list .goods-item .goods-right.data-v-40bf3588 {
+    width: calc(100% - 115rpx);
+}
+.plugins-binding-data-list .item .binding-goods-list .goods-item .goods-images.data-v-40bf3588 {
+    width: 100rpx;
+    height: 100rpx !important;
+}
+.plugins-binding-data-list .item .bottom-elastic.data-v-40bf3588 {
+    left: 0;
+    bottom: 0;
+}
+@-webkit-keyframes gradient-data-v-40bf3588 {
+0% {
+        background-position: 0% 50%;
+}
+50% {
+        background-position: 100% 50%;
+}
+100% {
+        background-position: 0% 50%;
+}
+}
+@keyframes gradient-data-v-40bf3588 {
+0% {
+        background-position: 0% 50%;
+}
+50% {
+        background-position: 100% 50%;
+}
+100% {
+        background-position: 0% 50%;
+}
+}
+

@@ -1,0 +1,24 @@
+.goods-buy-number.data-v-76155517 {
+    height: 70rpx;
+}
+.number-content.data-v-76155517 {
+    background: #eee;
+    border: 1px solid #eee;
+}
+.number-content .number-submit.data-v-76155517 {
+    width: 80rpx;
+    font-weight: bold;
+}
+.number-content input.data-v-76155517 {
+    width: 50px;
+}
+.number-content .number-submit.data-v-76155517,
+.number-content input.data-v-76155517 {
+    padding: 0;
+    height: 60rpx;
+    line-height: 60rpx;
+}
+.right-width .fr.data-v-76155517 {
+    width: calc(100% - 190rpx);
+}
+

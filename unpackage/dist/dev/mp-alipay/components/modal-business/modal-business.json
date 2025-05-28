@@ -1,0 +1,10 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "component-app-admin": "/components/app-admin/app-admin",
+    "component-user-base": "/components/user-base/user-base",
+    "component-popupscreen": "/components/popupscreen/popupscreen",
+    "component-certificate": "/components/certificate/certificate"
+  }
+}

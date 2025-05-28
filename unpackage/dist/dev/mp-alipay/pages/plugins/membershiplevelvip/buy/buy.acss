@@ -1,0 +1,56 @@
+/**
+* 导航
+*/
+.nav.data-v-3a4d2d65 {
+    height: 80rpx;
+    line-height: 80rpx;
+}
+.nav.average-1 .item.data-v-3a4d2d65 {
+    width: calc(100% - 80rpx);
+}
+.nav.average-2 .item.data-v-3a4d2d65 {
+    width: calc(50% - 80rpx);
+}
+.nav.average-3 .item.data-v-3a4d2d65 {
+    width: calc((100% / 3) - 80rpx);
+}
+/**
+ * 分割线
+ */
+.divider.data-v-3a4d2d65::before,
+.divider.data-v-3a4d2d65::after {
+    content: '';
+    width: 100rpx;
+    height: 2rpx;
+    background: #333333;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+}
+.divider.data-v-3a4d2d65::before {
+    left: -120rpx;
+}
+.divider.data-v-3a4d2d65::after {
+    right: -120rpx;
+}
+/**
+* 内容
+*/
+.data-list .list.data-v-3a4d2d65 {
+    width: calc((100% / 3) - 24rpx);
+}
+.data-list .list .item.data-v-3a4d2d65 {
+    background: #F7F7F7;
+    border-radius: 8px 40px 8px 8px;
+    padding: 50rpx 32rpx 20rpx 32rpx;
+    border: 1px solid #F7F7F7;
+}
+.data-list .list .item.active.data-v-3a4d2d65 {
+    border-color: #F1513C;
+    background-color: #FEF0E8;
+}
+.data-list .list .item .price.data-v-3a4d2d65 {
+    margin-top: 16rpx;
+}
+

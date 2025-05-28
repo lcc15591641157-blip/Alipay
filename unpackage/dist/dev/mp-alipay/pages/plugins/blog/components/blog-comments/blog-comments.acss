@@ -1,0 +1,586 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**
+ * 聚合点赞、评论、分享
+ */
+.blog-comments-bottom-container .item.data-v-7536afaa:not(:last-child) {
+    margin-right: 64rpx;
+}
+.blog-comments-reply-container .emoji-icon.data-v-7536afaa,
+.blog-comments-modal .emoji-icon.data-v-7536afaa {
+    width: 40rpx;
+    height: 40rpx !important;
+}
+.blog-comments-reply-container .user-avatar.data-v-7536afaa {
+    width: 72rpx;
+    height: 72rpx !important;
+    border: 1px solid #eee;
+}
+.blog-comments-reply-container .right-base.data-v-7536afaa {
+    padding-left: 16rpx;
+}
+.blog-comments-reply-container .right-base .comments.data-v-7536afaa {
+    background-color: #f8f8f8;
+}
+.blog-comments-reply-container .right-base textarea.data-v-7536afaa {
+    height: 120rpx;
+}
+.blog-comments-modal.data-v-7536afaa {
+    top: 0;
+    left: 0;
+    width: calc(100% - 80rpx);
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40rpx;
+    z-index: 10;
+}
+.blog-comments-modal-content.data-v-7536afaa {
+    padding: 10px;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-top: 30%;
+    max-width: calc(800px - 180rpx);
+}
+.blog-comments-modal-content textarea.data-v-7536afaa {
+    height: 200rpx;
+}
+.blog-comments-modal-content .close.data-v-7536afaa {
+    top: 20rpx;
+    right: 20rpx;
+}
+.comment-btn.data-v-7536afaa {
+    height: 56rpx;
+    line-height: 56rpx;
+    padding: 0 24rpx;
+}
+.comment-btn-default.data-v-7536afaa {
+    border: 2rpx solid #d8dadc;
+    background-color: #d8dadc;
+}
+/**
+ * 评论列表
+ */
+.blog-comments-list > .item .user-avatar.data-v-7536afaa {
+    width: 72rpx;
+    height: 72rpx;
+    border: 1px solid #eee;
+}
+.blog-comments-list .comments-base.data-v-7536afaa,
+.blog-comments-list .comments-content.data-v-7536afaa {
+    padding-left: 16rpx;
+    padding-right: 20rpx;
+}
+.reply-blog-comments-list.data-v-7536afaa {
+    margin-top: 28rpx;
+}
+.reply-blog-comments-list .right-content.data-v-7536afaa {
+    padding-left: 16rpx;
+}
+

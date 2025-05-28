@@ -1,0 +1,11 @@
+/*
+* 列表
+*/
+.select-scroll-box.data-v-63ffa6da {
+    height: calc(100vh - 186rpx);
+}
+.data-list .item .select-icon.data-v-63ffa6da {
+    width: 35rpx;
+    height: 35rpx !important;
+}
+

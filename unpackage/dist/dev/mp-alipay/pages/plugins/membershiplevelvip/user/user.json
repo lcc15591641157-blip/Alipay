@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "component-common": "/components/common/common",
+    "component-nav-back": "/components/nav-back/nav-back",
+    "component-no-data": "/components/no-data/no-data"
+  }
+}

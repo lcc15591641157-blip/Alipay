@@ -1,0 +1,1 @@
+<block a:if="{{is_show}}"><view data-event-opts="{{[['tap',[['url_event',['$event']]]]]}}" class="img-outer pr wh-auto ht-auto data-v-d9a0589e" style="{{(border_style)}}" onTap="__e"><image-empty vue-id="5a7db96a-1" propImageSrc="{{img}}" propStyle="{{image_style}}" propErrorStyle="width: 60rpx;height: 60rpx;" class="data-v-d9a0589e" onVueInit="__l"></image-empty></view></block>

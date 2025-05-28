@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-goods-list": "/components/goods-list/goods-list"
+  }
+}

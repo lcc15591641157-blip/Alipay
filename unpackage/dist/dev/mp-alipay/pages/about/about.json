@@ -1,0 +1,8 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-app-admin": "/components/app-admin/app-admin"
+  }
+}

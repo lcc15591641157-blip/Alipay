@@ -1,0 +1,54 @@
+/**
+ * 秒杀导航
+ */
+.title.data-v-4b16d89d {
+    width: 142rpx;
+}
+.seckill-right-title.data-v-4b16d89d {
+    padding-right: 40rpx;
+}
+.nav_seckill .item.data-v-4b16d89d {
+    width: 176rpx;
+    padding: 26rpx 0;
+    opacity: 0.5;
+    flex-basis: 176rpx;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+.nav_seckill .item.active.data-v-4b16d89d {
+    opacity: 1;
+}
+.nav_seckill .item .time.data-v-4b16d89d {
+    line-height: 50rpx;
+}
+.nav_seckill .item .state.data-v-4b16d89d {
+    margin-top: 4rpx;
+    padding: 0 14rpx;
+    display: inline-flex;
+}
+.nav_seckill .item.active .state.data-v-4b16d89d {
+    font-size: 22rpx;
+    background-color: #fff;
+}
+/**
+ * 规则弹窗
+ */
+.rule.data-v-4b16d89d {
+    padding: 42rpx 26rpx;
+    max-height: 50vh;
+}
+.rule .item.data-v-4b16d89d {
+    padding-bottom: 100rpx;
+    max-height: calc(50vh - 164rpx);
+}
+.rule button.data-v-4b16d89d {
+    margin: 20rpx 70rpx 42rpx 70rpx;
+    height: 80rpx;
+    line-height: 80rpx;
+}
+/**
+ * 内容
+ */
+.scroll-y.data-v-4b16d89d {
+}
+

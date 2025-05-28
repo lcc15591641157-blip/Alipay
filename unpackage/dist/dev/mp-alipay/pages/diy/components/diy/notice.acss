@@ -1,0 +1,31 @@
+.news-box.data-v-358e2130 {
+  overflow: hidden;
+  padding: 0 20rpx;
+  background: #fff;
+}
+.news-card.data-v-358e2130 {
+  padding: 30rpx;
+  background: #fff;
+}
+.num.data-v-358e2130 {
+  padding-right: 14rpx;
+  color: #999;
+}
+.one1.data-v-358e2130 {
+  color: #ea3323;
+}
+.one2.data-v-358e2130 {
+  color: #ff7303;
+}
+.one3.data-v-358e2130 {
+  color: #ffc300;
+}
+.two-style.data-v-358e2130 {
+  width: 48rpx;
+  height: 48rpx;
+}
+.break.data-v-358e2130 {
+  word-break: break-word;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}

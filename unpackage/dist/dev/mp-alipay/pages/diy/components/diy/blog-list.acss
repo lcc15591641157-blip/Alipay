@@ -1,0 +1,24 @@
+.style1 .item.data-v-fa460dee {
+  max-width: 100%;
+}
+.style2 .item .img.data-v-fa460dee {
+  width: 100%;
+}
+.style3 .item.data-v-fa460dee {
+  width: 100%;
+}
+.style3 .item .img.data-v-fa460dee {
+  width: 100%;
+}
+.style4 .item.data-v-fa460dee {
+  width: 100%;
+}
+.style4 .item.data-v-fa460dee:not(:last-child) {
+  border-bottom: 2rpx solid #eee;
+}
+.style5 .item.data-v-fa460dee {
+  width: 100%;
+}
+.style5 .item .img.data-v-fa460dee {
+  width: 100%;
+}

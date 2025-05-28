@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-no-data": "/components/no-data/no-data"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "always",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "component-diy": "/pages/diy/components/diy/diy",
+    "component-layout": "/pages/design/components/layout/layout",
+    "component-binding-list": "/pages/plugins/binding/components/binding-list/binding-list",
+    "component-realstore-list": "/pages/plugins/realstore/components/realstore-list/realstore-list",
+    "component-shop-list": "/pages/plugins/shop/components/shop-list/shop-list",
+    "component-blog-list": "/pages/plugins/blog/components/blog-list/blog-list",
+    "component-activity-list": "/pages/plugins/activity/components/activity-list/activity-list",
+    "component-magic-list": "/pages/plugins/magic/components/magic-list/magic-list",
+    "component-common": "/components/common/common",
+    "component-search": "/components/search/search",
+    "component-quick-nav": "/components/quick-nav/quick-nav",
+    "component-icon-nav": "/components/icon-nav/icon-nav",
+    "component-banner": "/components/slider/slider",
+    "component-countdown": "/components/countdown/countdown",
+    "component-badge": "/components/badge/badge",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-copyright": "/components/copyright/copyright",
+    "component-online-service": "/components/online-service/online-service",
+    "component-goods-list": "/components/goods-list/goods-list",
+    "component-choice-location": "/components/choice-location/choice-location"
+  }
+}

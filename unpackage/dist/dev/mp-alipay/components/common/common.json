@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "component-diy-footer": "/components/diy-footer/diy-footer",
+    "component-modal-business": "/components/modal-business/modal-business"
+  }
+}

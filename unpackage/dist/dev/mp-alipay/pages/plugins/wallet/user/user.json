@@ -1,0 +1,18 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-nav-back": "/components/nav-back/nav-back",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-wallet-log": "/pages/plugins/wallet/components/wallet-log/wallet-log",
+    "component-user-recharge": "/pages/plugins/wallet/components/user-recharge/user-recharge",
+    "component-user-cash": "/pages/plugins/wallet/components/user-cash/user-cash",
+    "component-transfer": "/pages/plugins/wallet/components/transfer/transfer"
+  }
+}

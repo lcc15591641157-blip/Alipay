@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "uni-icons": "/uni_modules/uni-icons/components/uni-icons/uni-icons",
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line"
+  }
+}

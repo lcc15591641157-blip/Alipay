@@ -1,0 +1,16 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-search": "/components/search/search",
+    "component-banner": "/components/slider/slider",
+    "component-icon-nav": "/components/icon-nav/icon-nav",
+    "component-realstore-list": "/pages/plugins/realstore/components/realstore-list/realstore-list",
+    "component-title": "/components/title/title",
+    "component-choice-location": "/components/choice-location/choice-location"
+  }
+}

@@ -1,0 +1,12 @@
+.w.data-v-5d95ca01 {
+  width: 100%;
+}
+.h.data-v-5d95ca01 {
+  height: 100%;
+}
+.half-width.data-v-5d95ca01 {
+  width: 50%;
+}
+.gap-20.data-v-5d95ca01 {
+  gap: 40rpx;
+}

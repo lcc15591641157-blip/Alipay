@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "always",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-diy": "/pages/diy/components/diy/diy",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line"
+  }
+}

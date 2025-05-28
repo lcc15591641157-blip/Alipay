@@ -1,0 +1,11 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "model-text": "/pages/diy/components/diy/modules/custom/model-text",
+    "model-lines": "/pages/diy/components/diy/modules/custom/model-lines",
+    "model-image": "/pages/diy/components/diy/modules/custom/model-image",
+    "model-icon": "/pages/diy/components/diy/modules/custom/model-icon",
+    "model-panel": "/pages/diy/components/diy/modules/custom/model-panel"
+  }
+}

@@ -1,0 +1,135 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/**
+ * 弹窗
+ */
+.lang-popup-container.data-v-773f2aec {
+    padding: 20rpx 10rpx 0 10rpx;
+    background: #fff;
+}
+.lang-popup-container .close.data-v-773f2aec {
+    position: absolute;
+    top: 24rpx;
+    right: 20rpx;
+    z-index: 2;
+}
+.lang-popup-title.data-v-773f2aec {
+    position: absolute;
+    top: 20rpx;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+            transform: translateX(-50%);
+    z-index: 2;
+    font-size: 32rpx;
+}
+.lang-popup-content.data-v-773f2aec {
+    max-height: 80vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    padding: 50rpx 20rpx;
+    padding-bottom: 40rpx;
+}
+.lang-popup-list.data-v-773f2aec {
+    padding: 20rpx 0;
+    border-bottom: 1px solid #f5f5f5;
+    font-size: 32rpx;
+}
+

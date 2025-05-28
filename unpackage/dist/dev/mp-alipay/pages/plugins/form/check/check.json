@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "uni-icons": "/uni_modules/uni-icons/components/uni-icons/uni-icons",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup"
+  }
+}

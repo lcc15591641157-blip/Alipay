@@ -1,0 +1,1 @@
+<view class="video pr wh-auto ht-auto"><video class="wh-auto ht-auto" style="{{('object-fit: cover;'+video_style)}}" src="{{video}}" poster="{{video_img}}" objectFit="cover"></video></view>

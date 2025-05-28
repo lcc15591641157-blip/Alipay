@@ -1,0 +1,8 @@
+.top-img.data-v-5d5b5875 {
+  height: 72rpx;
+  width: 72rpx;
+  border-radius: 8rpx;
+}
+.gap-x-10.data-v-5d5b5875 {
+  row-gap: 20rpx;
+}

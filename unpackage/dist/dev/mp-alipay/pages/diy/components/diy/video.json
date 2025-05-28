@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "video-player": "/pages/diy/components/diy/modules/video-player/video-player"
+  }
+}

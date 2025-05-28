@@ -1,0 +1,10 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "usingComponents": {
+    "w-qrcode": "/uni_modules/wmf-code/components/w-qrcode/w-qrcode",
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data"
+  }
+}

@@ -1,0 +1,11 @@
+
+.nav-child .item.data-v-ffce3940 {
+    height: 60rpx;
+    line-height: 60rpx;
+    padding: 0 30rpx;
+    min-width: 84rpx;
+}
+.cash-item .name.data-v-ffce3940 {
+    min-width: 112rpx;
+}
+

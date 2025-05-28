@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "auto",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-nav-back": "/components/nav-back/nav-back",
+    "component-no-data": "/components/no-data/no-data",
+    "component-popup": "/components/popup/popup"
+  }
+}

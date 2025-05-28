@@ -1,0 +1,7 @@
+.hot.data-v-5ee6c9bc {
+  min-height: 20rpx;
+}
+.hot .hot_box.data-v-5ee6c9bc {
+  position: absolute;
+  opacity: 0.4;
+}

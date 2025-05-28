@@ -1,0 +1,10 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-payment": "/components/payment/payment"
+  }
+}

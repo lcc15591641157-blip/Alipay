@@ -1,0 +1,28 @@
+
+.data-v-cc2c38fe .popup-bottom {
+    border-radius: 0;
+}
+.picker-view.data-v-cc2c38fe {
+    width: 32%; height: 480rpx
+}
+.picker-view-column.data-v-cc2c38fe {
+    height: 480rpx !important;
+}
+.g-dp-ctt-wrapper.data-v-cc2c38fe {
+    height: 480rpx;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.g-dp-ctt-wp-item.data-v-cc2c38fe {
+    width: 100%;
+    height: 88rpx;
+    line-height: 88rpx;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 30rpx;
+}
+

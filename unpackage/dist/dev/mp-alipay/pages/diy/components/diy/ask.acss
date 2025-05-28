@@ -1,0 +1,34 @@
+.one1.data-v-08670cce {
+  color: #fff !important;
+  background: #FF6565 !important;
+}
+.one2.data-v-08670cce {
+  color: #fff !important;
+  background: #FF9F2F !important;
+}
+.one3.data-v-08670cce {
+  color: #fff !important;
+  background: #FFC889 !important;
+}
+.top-style.data-v-08670cce {
+  color: #EBAB2A;
+  background: #fff;
+  padding: 0 10rpx;
+  width: 34rpx;
+  height: 34rpx;
+  font-weight: 400;
+  font-size: 24rpx;
+  line-height: 34rpx;
+  text-align: right;
+  font-style: normal;
+  border-radius: 8rpx;
+  text-align: center;
+  box-sizing: border-box;
+}
+.container.data-v-08670cce {
+  -webkit-column-count: 2;
+          column-count: 2;
+}
+.gap-10.data-v-08670cce {
+  gap: 20rpx;
+}

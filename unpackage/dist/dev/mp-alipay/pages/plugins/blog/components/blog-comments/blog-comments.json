@@ -1,0 +1,10 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-popup": "/components/popup/popup",
+    "component-share-popup": "/components/share-popup/share-popup",
+    "component-emoji-popup": "/components/emoji-popup/emoji-popup"
+  }
+}

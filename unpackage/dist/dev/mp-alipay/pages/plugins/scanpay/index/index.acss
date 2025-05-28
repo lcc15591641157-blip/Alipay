@@ -1,0 +1,112 @@
+.scanpay-logo.data-v-21c33679 {
+    width: 92rpx;
+    height: 92rpx !important;
+}
+.badge.data-v-21c33679 {
+    min-width: 50rpx;
+    height: 32rpx;
+    line-height: 32rpx;
+    background: #D5D5D5;
+    border-radius: 4rpx;
+    padding: 0 12rpx;
+    font-size: 22rpx;
+}
+.unit.data-v-21c33679 {
+    font-size: 42rpx;
+}
+.img-pay.data-v-21c33679 {
+    width: 40rpx;
+}
+.pay-scroll.data-v-21c33679 {
+    max-height: calc(100vh - 1102rpx);
+    min-height: 140rpx;
+    overflow-y: auto;
+}
+.data-v-21c33679::-webkit-scrollbar {
+    display: none;
+}
+.sub-key.data-v-21c33679 {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding: 0;
+}
+.title-padding.data-v-21c33679 {
+    padding: 16rpx;
+}
+
+/**
+ * 页面底部浮动、增加底部边距
+ */
+.page-pay-fixed.data-v-21c33679 {
+    padding-bottom: calc(536rpx + env(safe-area-inset-bottom) - 40rpx);
+}
+.edit-width.data-v-21c33679 {
+    min-width: 50rpx;
+}
+.key-1.data-v-21c33679 {
+    padding: 26rpx 0;
+}
+.repair.data-v-21c33679 {
+    margin-left: -2rpx;
+}
+.fw-n.data-v-21c33679 {
+    font-weight: 400;
+}
+.sub-key-content .key-num.data-v-21c33679 {
+    transition: all 0.15s ease-in-out;
+}
+.sub-key-content .key-num.data-v-21c33679:active {
+    background-color: rgba(0, 0, 0, 0.1) !important;
+}
+.sub-key-content .key-num.sub.data-v-21c33679:active {
+    background-color: rgba(230, 67, 64, 0.85) !important;
+}
+
+/* 弹框 */
+.dialog-container.data-v-21c33679 {
+    width: 600rpx;
+    border-radius: 22rpx;
+    background-color: #fff;
+}
+.dialog-title.data-v-21c33679 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 30rpx;
+    font-size: 32rpx;
+    text-align: center;
+}
+.dialog-content.data-v-21c33679 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 40rpx;
+}
+.dialog-input.data-v-21c33679 {
+    flex: 1;
+    font-size: 28rpx;
+    border: 2rpx #eee solid;
+    height: 80rpx;
+    line-height: 80rpx;
+    min-height: 80rpx;
+    padding: 0 20rpx;
+    border-radius: 10rpx;
+    color: #555;
+    background: #F1F1F1;
+    box-sizing: unset !important;
+}
+.dialog-btn-group.data-v-21c33679 {
+    display: flex;
+    flex-direction: row;
+}
+.dialog-btn.data-v-21c33679 {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 90rpx;
+    font-size: 32rpx;
+}
+

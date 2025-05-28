@@ -1,0 +1,97 @@
+
+.online-service-movable-container.data-v-585b09e4 {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: transparent;
+    pointer-events: none;
+    z-index: 2;
+}
+.online-service-event-submit.data-v-585b09e4 {
+    pointer-events: auto;
+}
+.online-service-event-submit.data-v-585b09e4,
+.online-service-event-submit .chat-btn.data-v-585b09e4 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.online-service-event-submit .chat-btn.data-v-585b09e4 {
+    border: 0;
+    padding: 0;
+}
+.online-service-event-submit .icon.data-v-585b09e4 {
+    width: 50px !important;
+    height: 50px !important;
+    position: relative;
+}
+.goods-chat-container .chat-btn.data-v-585b09e4 {
+    padding: 0;
+    border: 0;
+    line-height: initial;
+    font-size: 24rpx;
+    background: transparent;
+}
+.goods-chat-container .icon.data-v-585b09e4 {
+    width: 40rpx;
+    height: 40rpx;
+    margin: 10rpx 0 5rpx 0;
+}
+.goods-chat-container .text.data-v-585b09e4 {
+    margin-top: -10rpx;
+}
+.goods-chat-container .alipay-contact.data-v-585b09e4 {
+    margin-top: 10rpx;
+}
+.goods-chat-container .alipay-contact .text.data-v-585b09e4 {
+    margin-top: -5rpx;
+}
+.online-service-event-submit .alipay-chat-btn.data-v-585b09e4 {
+    line-height: initial;
+    display: block;
+}
+
+/**
+ * 呼吸灯
+ */
+.spread.data-v-585b09e4 {
+    background-color: rgba(238, 73, 70,0.4);
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    position: relative;
+    z-index: 1;
+}
+.spread .ring.data-v-585b09e4 {
+    /* 速度为1.5 * 层数 = 实际运行速度，速度修改则 animation-delay 属性也修改相同速度 */
+    -webkit-animation: pulsing-data-v-585b09e4 1.5s ease-out infinite;
+            animation: pulsing-data-v-585b09e4 1.5s ease-out infinite;
+    z-index: -1;
+}
+/* 速度为1*层数 */
+.spread .ring.data-v-585b09e4:nth-of-type(1) {
+    -webkit-animation-delay: -1.5s;
+    animation-delay: -1.5s;
+}
+/* 速度为1*层数 */
+.spread .ring.data-v-585b09e4:nth-of-type(2) {
+    -webkit-animation-delay: -2s;
+    animation-delay: -2s;
+}
+@-webkit-keyframes pulsing-data-v-585b09e4 {
+100% {
+        -webkit-transform: scale(1.35);
+                transform: scale(1.35);
+        opacity: 0
+}
+}
+@keyframes pulsing-data-v-585b09e4 {
+100% {
+        -webkit-transform: scale(1.35);
+                transform: scale(1.35);
+        opacity: 0
+}
+}
+

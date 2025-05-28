@@ -1,0 +1,33 @@
+
+.update-container.data-v-04a627cc,
+.star-container.data-v-04a627cc {
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+    padding-top: 26vh;
+}
+.update-container .update-content.data-v-04a627cc {
+    width: 75vw;
+    padding-top: 100rpx;
+    border-radius: 20rpx;
+}
+.update-container .update-content .update-alert-bg-images.data-v-04a627cc {
+    margin-top: -180rpx;
+}
+.update-container .update-content .name.data-v-04a627cc {
+    left: 36rpx;
+    top: 60rpx;
+}
+.update-container .update-content .version.data-v-04a627cc {
+    left: 36rpx;
+    top: 140rpx;
+}
+.update-container .update-content .content.data-v-04a627cc {
+    max-height: 26vh;
+}
+.star-container .star-content.data-v-04a627cc {
+    border-radius: 20rpx;
+}
+.star-container .star-content .star-alert-images.data-v-04a627cc {
+    max-width: 460rpx;
+}
+

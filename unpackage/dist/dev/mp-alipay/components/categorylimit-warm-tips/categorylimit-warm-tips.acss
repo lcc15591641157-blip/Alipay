@@ -1,0 +1,18 @@
+
+.plugins-categorylimit-warm-tips-mask.data-v-408c7466 {
+    left: 0;
+    top: 0;
+    background: rgb(0, 0, 0, 0.6);
+    z-index: 10;
+}
+.plugins-categorylimit-warm-tips-content.data-v-408c7466 {
+    z-index: 11;
+    width: calc(100% - 240rpx);
+    left: 50%;
+    top: 50%;
+    height: -webkit-max-content;
+    height: max-content;
+    -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+}
+

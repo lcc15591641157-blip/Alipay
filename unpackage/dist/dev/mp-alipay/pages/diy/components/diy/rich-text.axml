@@ -1,0 +1,1 @@
+<view class="diy-rich-text" style="{{(style_container)}}"><view style="{{(style_img_container)}}"><mp-html vue-id="6ebb0e7e-1" content="{{content}}" onVueInit="__l"></mp-html></view></view>

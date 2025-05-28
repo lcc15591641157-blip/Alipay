@@ -1,0 +1,10 @@
+.right-0.data-v-71b1f7f8 {
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+}
+.break.data-v-71b1f7f8 {
+  word-break: break-word;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}

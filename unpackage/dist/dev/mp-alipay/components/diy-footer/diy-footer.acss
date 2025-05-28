@@ -1,0 +1,34 @@
+.footer-nav.data-v-af075978 {
+  z-index: 102;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  margin: 0 auto;
+  background-color: transparent;
+}
+.footer-nav .footer-nav-content.data-v-af075978 {
+  min-height: 140rpx;
+  box-sizing: border-box;
+}
+.footer-nav .footer-nav-content .img-content.data-v-af075978 {
+  width: 44rpx;
+  height: 44rpx;
+}
+.footer-nav .footer-nav-content .img-content .img-item.data-v-af075978 {
+  width: 44rpx;
+  height: 44rpx;
+  opacity: 0;
+}
+.footer-nav .footer-nav-content .img-content .img-item.active.data-v-af075978 {
+  opacity: 1;
+}
+.footer-nav .footer-nav-content .img-content .img-item .img.data-v-af075978 {
+  width: 44rpx;
+  height: 44rpx;
+}
+.footer-nav .footer-nav-content .badge-icon.data-v-af075978 {
+  margin-top: -70rpx;
+  margin-right: -70rpx;
+}

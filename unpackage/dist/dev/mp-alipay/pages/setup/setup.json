@@ -1,0 +1,9 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "usingComponents": {
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-lang-switch": "/components/lang-switch/lang-switch"
+  }
+}

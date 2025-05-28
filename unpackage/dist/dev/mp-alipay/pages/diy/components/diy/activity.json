@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "image-empty": "/pages/diy/components/diy/modules/image-empty",
+    "component-goods-list": "/pages/diy/components/diy/goods-list"
+  }
+}

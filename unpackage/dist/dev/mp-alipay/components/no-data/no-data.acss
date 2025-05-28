@@ -1,0 +1,106 @@
+
+.no-data-box.data-v-1a4b7c72 {
+    padding: 15% 0;
+}
+.no-data-box .image.data-v-1a4b7c72 {
+    width: 160rpx;
+    margin-bottom: 30rpx;
+}
+.no-data-box .no-data-tips.data-v-1a4b7c72 {
+    font-size: 24rpx;
+    color: #999;
+}
+.no-data-loading .title.data-v-1a4b7c72 {
+    color: #999;
+}
+/**
+ * 名称加载
+ */
+.loading-title-animation.data-v-1a4b7c72,
+.network-type-tips.data-v-1a4b7c72 {
+    padding-top: 25%;
+}
+.loading-title-animation.data-v-1a4b7c72 {
+    background: #e7e7e7 -webkit-linear-gradient(left, #c6c6c6 0%, #c6c6c6 90%) no-repeat 0 0;
+    background-size: 20% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 60rpx;
+    font-weight: bold;
+    -webkit-animation: loading-text-animation-data-v-1a4b7c72 2s linear infinite;
+    animation: loading-text-animation-data-v-1a4b7c72 2s linear infinite;
+}
+@-webkit-keyframes loading-text-animation-data-v-1a4b7c72 {
+0% {
+        background-position: 0 0;
+}
+100% {
+        background-position: 100% 100%;
+}
+}
+@keyframes loading-text-animation-data-v-1a4b7c72 {
+0% {
+        background-position: 0 0;
+}
+100% {
+        background-position: 100% 100%;
+}
+}
+/**
+ * logo加载
+ */
+.loading-logo-content.data-v-1a4b7c72 {
+    position: absolute;
+    width: 140rpx;
+    height: 140rpx;
+    left: calc(50% - 70rpx);
+    top: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff;
+    margin-top: 50%;
+}
+.loading-logo-content .loading-logo.data-v-1a4b7c72 {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 30rpx;
+    top: 30rpx;
+    width: 80rpx;
+    height: 80rpx;
+    opacity: 0.8;
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.loading-logo-content .loading-border.data-v-1a4b7c72 {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 168rpx;
+    height: 168rpx;
+    left: -14rpx;
+    top: -14rpx;
+    opacity: 0.8;
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+/**
+ * 骨架屏
+ */
+.skeleton-header.data-v-1a4b7c72 {
+
+    padding-top: 25px;
+    padding-bottom: 55px;
+}
+.no-data-box.skeleton.data-v-1a4b7c72 {
+    padding: 0;
+}
+.no-data-loading .goods-category-content > .left.data-v-1a4b7c72 {
+    width: 30%;
+}
+.no-data-loading .goods-category-content > .right.data-v-1a4b7c72 {
+    width: 70%;
+}
+

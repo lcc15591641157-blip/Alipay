@@ -1,0 +1,43 @@
+/*
+* 导航
+*/
+.nav-base .item.data-v-b4dd9074 {
+    width: 16.66%;
+}
+.order-scroll.data-v-b4dd9074 {
+    height: calc(100vh - 80rpx);
+}
+/*
+* 列表
+*/
+.goods-base.data-v-b4dd9074 {
+    min-height: 160rpx;
+    margin-left: 180rpx;
+}
+.goods-image.data-v-b4dd9074 {
+    width: 160rpx;
+    height: 160rpx;
+}
+.warehouse-group-icon.data-v-b4dd9074 {
+    width: 30rpx;
+    height: 30rpx;
+}
+.orderaftersale-btn-text.data-v-b4dd9074 {
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+/**
+* 支付方式
+*/
+.payment-list .item.data-v-b4dd9074 {
+    width: 50%;
+}
+.payment-list .item-content.data-v-b4dd9074 {
+    padding: 20rpx 10rpx;
+}
+.payment-list .item-content image.data-v-b4dd9074 {
+    width: 50rpx;
+    height: 50rpx !important;
+}
+

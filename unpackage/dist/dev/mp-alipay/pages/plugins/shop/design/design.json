@@ -1,0 +1,10 @@
+{
+  "pullRefresh": true,
+  "usingComponents": {
+    "component-layout": "/pages/design/components/layout/layout",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-shop-header": "/pages/plugins/shop/components/shop-header/shop-header"
+  }
+}

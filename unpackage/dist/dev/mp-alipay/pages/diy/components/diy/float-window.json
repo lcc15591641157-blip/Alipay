@@ -1,0 +1,9 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "image-empty": "/pages/diy/components/diy/modules/image-empty",
+    "component-online-service": "/components/online-service/online-service",
+    "component-quick-nav": "/components/quick-nav/quick-nav"
+  }
+}

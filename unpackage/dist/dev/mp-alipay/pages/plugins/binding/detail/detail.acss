@@ -1,0 +1,88 @@
+/**
+* 商品列表
+*/
+.data-list .item .goods-img.data-v-62ea8026 {
+    width: 160rpx;
+    height: 160rpx !important;
+}
+.data-list .item .binding-check.data-v-62ea8026 {
+    width: 40rpx;
+}
+.data-list .item .spec-choice.data-v-62ea8026 {
+    height: 40rpx;
+    line-height: 40rpx;
+    padding: 0 34rpx 0 20rpx;
+}
+.data-list .item .cart-badge-icon.data-v-62ea8026 {
+    top: -16rpx;
+    right: 0;
+}
+.lose-efficacy.data-v-62ea8026 {
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.6);
+}
+.lose-efficacy .rotate.data-v-62ea8026 {
+    width: 130rpx;
+    -webkit-transform: rotate(-30deg);
+            transform: rotate(-30deg);
+}
+.lose-efficacy .rotate-img.data-v-62ea8026 {
+    width: 100%;
+    -webkit-transform: rotate(30deg);
+            transform: rotate(30deg);
+}
+.lose-efficacy .rotate-text.data-v-62ea8026 {
+    margin-left: 18rpx;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+            transform: translateY(-50%);
+    opacity: 0.7;
+}
+/**
+ * 导航
+ */
+.bottom-fixed .left-price.data-v-62ea8026 {
+    width: calc(100% - 270rpx);
+}
+.bottom-fixed .right-button.data-v-62ea8026 {
+    width: 240rpx;
+}
+.bottom-fixed .right-button .btn.data-v-62ea8026 {
+    height: 80rpx;
+    line-height: 78rpx;
+}
+.bottom-fixed .left-price .discount-icon.data-v-62ea8026 {
+    border-top-right-radius: 30rpx;
+    border-bottom-left-radius: 30rpx;
+    background-image: linear-gradient(45deg, #a3f9a3, #248828, #8bc34a, #d2374c, #9c27b0);
+    background-size: 400%;
+    -webkit-animation: gradient-data-v-62ea8026 5s ease infinite;
+            animation: gradient-data-v-62ea8026 5s ease infinite;
+    padding: 0 16rpx;
+}
+.sales-price .price.data-v-62ea8026 {
+    font-size: 40rpx;
+}
+@-webkit-keyframes gradient-data-v-62ea8026 {
+0% {
+        background-position: 0% 50%;
+}
+50% {
+        background-position: 100% 50%;
+}
+100% {
+        background-position: 0% 50%;
+}
+}
+@keyframes gradient-data-v-62ea8026 {
+0% {
+        background-position: 0% 50%;
+}
+50% {
+        background-position: 100% 50%;
+}
+100% {
+        background-position: 0% 50%;
+}
+}
+

@@ -1,0 +1,9 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "magic-carousel": "/pages/diy/components/diy/modules/data-magic/magic-carousel",
+    "custom-index": "/pages/diy/components/diy/modules/data-magic/custom/index",
+    "video-index": "/pages/diy/components/diy/modules/data-magic/video/index"
+  }
+}

@@ -1,0 +1,33 @@
+
+.banner {
+        -webkit-transform: translateY(0);
+                transform: translateY(0);
+}
+.banner .image {
+        min-width: 100%;
+}
+.banner-mini,
+    .banner-mini .image {
+        height: 200rpx !important;
+}
+.banner-default,
+    .banner-default .image {
+        height: 280rpx !important;
+}
+.banner-max,
+    .banner-max .image {
+        height: 420rpx !important;
+}
+
+    /**
+	 * 指示点 左右定位
+	 */
+.swiper-left .uni-swiper__dots-box {
+        justify-content: start;
+        padding-left: 24rpx;
+}
+.swiper-right .uni-swiper__dots-box {
+        justify-content: end;
+        padding-right: 24rpx;
+}
+

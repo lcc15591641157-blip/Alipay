@@ -1,0 +1,11 @@
+
+.nav-child .item.data-v-0c43f734 {
+    height: 60rpx;
+    line-height: 60rpx;
+    padding: 0 30rpx;
+    min-width: 84rpx;
+}
+.log-item .name.data-v-0c43f734 {
+    min-width: 112rpx;
+}
+

@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "image-empty": "/pages/diy/components/diy/modules/image-empty",
+    "next-notice-bar": "/pages/diy/components/diy/modules/next-notice-bar"
+  }
+}

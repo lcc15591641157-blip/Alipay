@@ -1,0 +1,30 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "uni-icons": "/uni_modules/uni-icons/components/uni-icons/uni-icons",
+    "iconfont": "/components/iconfont/iconfont",
+    "mp-html": "/uni_modules/mp-html/components/mp-html/mp-html",
+    "component-binding-detail-list": "/pages/plugins/binding/components/binding-detail-list/binding-detail-list",
+    "component-realstore-list": "/pages/plugins/realstore/components/realstore-list/realstore-list",
+    "component-shop-list": "/pages/plugins/shop/components/shop-list/shop-list",
+    "component-ask-comments-goods": "/pages/plugins/ask/components/ask-comments-goods/ask-comments-goods",
+    "component-goods-comments": "/pages/goods-detail/components/goods-comments/goods-comments",
+    "component-coupon-card": "/pages/plugins/coupon/components/coupon-card/coupon-card",
+    "component-common": "/components/common/common",
+    "component-goods-buy": "/components/goods-buy/goods-buy",
+    "component-goods-batch-buy": "/components/goods-batch-buy/goods-batch-buy",
+    "component-popup": "/components/popup/popup",
+    "component-badge": "/components/badge/badge",
+    "component-countdown": "/components/countdown/countdown",
+    "component-no-data": "/components/no-data/no-data",
+    "component-trn-nav": "/components/trn-nav/trn-nav",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-online-service": "/components/online-service/online-service",
+    "component-share-popup": "/components/share-popup/share-popup",
+    "component-realstore-cart": "/components/realstore-cart/realstore-cart",
+    "component-goods-list": "/components/goods-list/goods-list",
+    "component-wholesale-rules": "/components/wholesale-rules/wholesale-rules",
+    "component-categorylimit-warm-tips": "/components/categorylimit-warm-tips/categorylimit-warm-tips"
+  }
+}

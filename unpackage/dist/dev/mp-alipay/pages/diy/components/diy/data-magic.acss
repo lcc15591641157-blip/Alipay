@@ -1,0 +1,48 @@
+.img-magic.data-v-5f24cd4c {
+  overflow: hidden;
+}
+.cube-selected.data-v-5f24cd4c {
+  position: absolute;
+  text-align: center;
+  box-sizing: border-box;
+}
+.text-line-1.data-v-5f24cd4c {
+  word-break: break-word;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+.style-size.data-v-5f24cd4c {
+  height: 100%;
+  width: 100%;
+}
+.style-size .style9.data-v-5f24cd4c {
+  position: relative;
+  overflow: hidden;
+}
+.dot-center.data-v-5f24cd4c {
+  left: 50%;
+  -webkit-transform: translateX(-50%);
+          transform: translateX(-50%);
+}
+.dot-right.data-v-5f24cd4c {
+  right: 0;
+}
+.dot.data-v-5f24cd4c {
+  z-index: 3;
+}
+.dot .dot-item.data-v-5f24cd4c {
+  margin: 0 6rpx;
+}
+.gap-20.data-v-5f24cd4c {
+  gap: 40rpx;
+}
+.w.data-v-5f24cd4c {
+  width: 100%;
+}
+.h.data-v-5f24cd4c {
+  height: 100%;
+}
+.flex-basis-shrink.data-v-5f24cd4c {
+  flex-basis: content;
+  flex-shrink: 1;
+}

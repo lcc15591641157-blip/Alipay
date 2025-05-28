@@ -1,0 +1,1 @@
+<view class="{{(theme_view)}}"><block a:if="{{propStatus||false}}"><view class="data-bottom-line"><view class="bottom-exclude"><view class="line-item left"></view><view class="line-item msg">{{$root.m0}}</view><view class="line-item right"></view></view></view></block></view>

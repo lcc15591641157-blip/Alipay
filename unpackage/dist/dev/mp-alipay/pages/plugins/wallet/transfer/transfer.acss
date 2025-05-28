@@ -1,0 +1,14 @@
+.img.data-v-00215b01 {
+    width: 60rpx;
+    height: 60rpx;
+}
+.buy-submit.data-v-00215b01 {
+    height: 88rpx;
+    line-height: 88rpx;
+}
+.error-msg.data-v-00215b01 {
+    color: #FF6C6C;
+    height: 34rpx;
+    line-height: 34rpx;
+}
+

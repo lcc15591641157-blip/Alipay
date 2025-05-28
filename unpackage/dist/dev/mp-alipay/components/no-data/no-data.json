@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "x-skeleton": "/uni_modules/x-skeleton/components/x-skeleton/x-skeleton"
+  }
+}

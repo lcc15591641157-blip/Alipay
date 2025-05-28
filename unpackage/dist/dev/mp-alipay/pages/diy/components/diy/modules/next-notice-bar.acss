@@ -1,0 +1,23 @@
+
+.next-notice-bar-component.data-v-97f53860 {
+	overflow: hidden;
+	width: 100%;
+	height: 100%;
+}
+.next-notice-bar.data-v-97f53860 {
+	width: 100%;
+	overflow: hidden;
+}
+.next-notice-bar-content.data-v-97f53860,
+.next-notice-bar-list.data-v-97f53860,
+.next-notice-bar-item.data-v-97f53860 {
+	white-space: nowrap;
+	display: inline-block;
+}
+.next-notice-bar-content.data-v-97f53860 {
+	min-width: 200%;
+}
+.next-notice-bar-list.data-v-97f53860 {
+	min-width: 50%;
+}
+

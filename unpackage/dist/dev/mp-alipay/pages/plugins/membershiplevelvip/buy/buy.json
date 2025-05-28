@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-time-select": "/pages/common/components/time-select/time-select",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-payment": "/components/payment/payment"
+  }
+}

@@ -1,0 +1,20 @@
+
+.countdown.data-v-b87db930 {
+    line-height: 38rpx;
+}
+.countdown .timer-title.data-v-b87db930 {
+    color: #666;
+    margin-right: 10rpx;
+}
+.countdown .time.data-v-b87db930 {
+    padding: 0;
+    border-radius: 8rpx;
+    color: #fff;
+    min-width: 40rpx;
+    text-align: center;
+}
+.countdown .ds.data-v-b87db930 {
+    color: #4b5459;
+    padding: 0 8rpx;
+}
+

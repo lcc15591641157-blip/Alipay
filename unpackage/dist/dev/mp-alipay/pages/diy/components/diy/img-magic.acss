@@ -1,0 +1,32 @@
+.img-magic.data-v-2efceb43 {
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.cube-selected.data-v-2efceb43 {
+  position: absolute;
+  text-align: center;
+  box-sizing: border-box;
+}
+.style-size.data-v-2efceb43 {
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+}
+.style-size .three.data-v-2efceb43 {
+  width: 33%;
+  height: 100%;
+  position: relative;
+  box-sizing: border-box;
+}
+.style-size .style9-top.data-v-2efceb43 {
+  width: 50%;
+  height: 50%;
+  position: relative;
+  box-sizing: border-box;
+}
+.style-size .style9-bottom.data-v-2efceb43 {
+  width: 33.3333333333%;
+  height: 50%;
+  position: relative;
+  box-sizing: border-box;
+}

@@ -1,0 +1,40 @@
+/* 
+ * 顶部
+*/
+.coin-title {
+    background-size: 100% auto;
+    padding-top: 130rpx;
+
+    padding-top: calc(25px + 5px + 130rpx);
+
+    border-bottom-left-radius: 60rpx;
+    border-bottom-right-radius: 60rpx;
+}
+.coin-operate-list {
+    --size: 96rpx;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 32rpx;
+}
+/* 
+ * 内容
+*/
+.coin-content .coin-item {
+    max-height: calc(100vh - 688rpx);
+
+    max-height: calc(100vh - 688rpx - 25px - 5px);
+
+    overflow-y: auto;
+}
+.coin-content-list-img {
+    --size: 80rpx;
+    width: var(--size);
+    height: var(--size) !important;
+}
+/* 
+ * 明细弹窗
+*/
+.popup_user_detail_container .item {
+    background: #EFF0F1;
+}
+

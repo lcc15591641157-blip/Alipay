@@ -1,0 +1,1 @@
+<block a:if="{{is_show}}"><view data-event-opts="{{[['tap',[['url_event',['$event']]]]]}}" class="wh-auto ht-auto re oh data-v-6f2ab7da" style="{{(com_style)}}" onTap="__e"><view class="wh-auto ht-auto data-v-6f2ab7da" style="{{(com_img_style)}}"></view></view></block>

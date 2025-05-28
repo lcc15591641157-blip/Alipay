@@ -1,0 +1,8 @@
+.break.data-v-6f2ab7da {
+  word-wrap: break-word;
+  word-break: break-all;
+}
+.rich-text-content.data-v-6f2ab7da {
+  white-space: normal;
+  word-break: break-all;
+}

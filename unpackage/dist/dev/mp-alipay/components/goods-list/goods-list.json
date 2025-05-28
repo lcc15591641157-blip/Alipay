@@ -1,0 +1,10 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-badge": "/components/badge/badge",
+    "component-goods-buy": "/components/goods-buy/goods-buy",
+    "component-cart-para-curve": "/components/cart-para-curve/cart-para-curve"
+  }
+}

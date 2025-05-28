@@ -1,0 +1,41 @@
+
+.user-base-popup.data-v-aa5eaca8 {
+    padding: 36rpx;
+    position: relative;
+}
+.user-base-popup .close.data-v-aa5eaca8 {
+    position: absolute;
+    top: 36rpx;
+    right: 36rpx;
+    z-index: 2;
+}
+.user-base-avatar.data-v-aa5eaca8 {
+    width: 80rpx;
+    height: 80rpx !important;
+}
+.user-base-popup .form-gorup-title.data-v-aa5eaca8 {
+    line-height: 70rpx;
+    margin-bottom: 0;
+}
+.user-base-popup .user-nickname-container.data-v-aa5eaca8,
+.user-base-popup .user-mobile-container.data-v-aa5eaca8 {
+    width: calc(100% - 120rpx);
+}
+.form-container .form-gorup.data-v-aa5eaca8 {
+    padding: 24rpx 0;
+    border-radius: 0;
+}
+.form-container .form-gorup-title.data-v-aa5eaca8 {
+    font-weight: 400;
+}
+.sub-btn.data-v-aa5eaca8 {
+    width: 336rpx;
+    height: 84rpx;
+    line-height: 84rpx;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12rpx;
+}
+

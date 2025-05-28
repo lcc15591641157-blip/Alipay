@@ -1,0 +1,1 @@
+<view class="{{((('data-v-0377b5f3')+' '+'oh img_wh')+' '+propClass)}}" style="{{(empty_outer_style+propStyle)}}"><image style="{{(empty_style+'display: block;')}}" src="{{img_url}}" mode="{{propImgFit}}" data-event-opts="{{[['error',[['error_change',['$event']]]]]}}" onError="__e" class="data-v-0377b5f3"></image></view>

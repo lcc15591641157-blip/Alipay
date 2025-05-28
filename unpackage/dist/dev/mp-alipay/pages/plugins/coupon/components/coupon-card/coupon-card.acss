@@ -1,0 +1,61 @@
+
+.coupon-card.data-v-e56d4b52 {
+    border-radius: 24rpx;
+    height: 208rpx;
+}
+.card-left.data-v-e56d4b52 {
+    width: 176rpx;
+    padding: 24rpx 12rpx;
+    background: linear-gradient(95deg, #ff994b 0%, #ff6e00 100%);
+}
+.card-left.failure.data-v-e56d4b52 {
+    background: linear-gradient(95deg, #eeeeee 0%, #fafafa 100%);
+}
+.card-right.data-v-e56d4b52 {
+    padding: 32rpx 24rpx 32rpx 46rpx;
+    background-color: #ffe4d1;
+}
+.card-right.failure.data-v-e56d4b52 {
+    background: linear-gradient(95deg, #f8f8f8 0%, #e0dede 100%);
+}
+.card-info.failure.data-v-e56d4b52 {
+    padding-right: 116rpx;
+}
+.card-btn.data-v-e56d4b52 {
+    width: 116rpx;
+    text-align: center;
+    padding: 6rpx 0;
+    background: linear-gradient(93deg, #ff9747 0%, #ff6e01 100%);
+    border-radius: 13px;
+}
+.robbed.data-v-e56d4b52 {
+    background: #fbd3b7;
+}
+.received.data-v-e56d4b52 {
+    border-radius: 13px;
+    background: transparent;
+}
+.data-v-e56d4b52 .uni-progress-bar,.data-v-e56d4b52 .uni-progress-inner-bar {
+    border-radius: 6rpx;
+}
+.card-circle-top.data-v-e56d4b52,
+.card-circle-bottom.data-v-e56d4b52 {
+    width: 40rpx;
+    height: 40rpx;
+    background-color: #fff;
+    border-radius: 50%;
+    position: absolute;
+    left: 180rpx;
+    z-index: 1;
+}
+.card-circle-top.data-v-e56d4b52 {
+    top: -20rpx;
+}
+.card-circle-bottom.data-v-e56d4b52 {
+    bottom: -20rpx;
+}
+.card-image .image.data-v-e56d4b52 {
+    width: 136rpx;
+    height: 108rpx;
+}
+

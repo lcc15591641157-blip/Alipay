@@ -1,0 +1,1 @@
+<view class="{{(theme_view)}}"><web-view src="{{web_url}}"></web-view><component-common vue-id="02fa7554-1" ref="__r" data-ref="common" onVueInit="__l"></component-common></view>

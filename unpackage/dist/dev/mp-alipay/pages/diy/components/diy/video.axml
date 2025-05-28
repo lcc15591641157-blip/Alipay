@@ -1,0 +1,1 @@
+<view style="{{(style_container)}}"><view style="{{(style_img_container)}}"><view class="video pr" style="{{(style)}}"><video class="wh-auto ht-auto" style="object-fit:cover;" src="{{video}}" poster="{{video_img}}" objectFit="cover"></video></view></view></view>

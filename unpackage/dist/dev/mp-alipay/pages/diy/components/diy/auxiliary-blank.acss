@@ -1,0 +1,5 @@
+.right-0.data-v-0fc6d2ad {
+  top: 50%;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+}

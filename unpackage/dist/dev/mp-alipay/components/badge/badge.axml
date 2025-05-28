@@ -1,0 +1,1 @@
+<view class="{{(('data-v-46b76ccc')+' '+theme_view)}}"><block a:if="{{propNumber!=0}}"><view class="am-badge data-v-46b76ccc"><view class="{{(('data-v-46b76ccc')+' '+('am-badge-text '+(propNumber>99?'am-badge-text-max':'')))}}"><text class="data-v-46b76ccc">{{propNumber>99?'99+':propNumber}}</text></view></view></block></view>

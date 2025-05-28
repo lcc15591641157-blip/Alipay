@@ -1,0 +1,30 @@
+.img_wh.data-v-ead0528a {
+  width: 100%;
+  height: 100%;
+}
+.discount-icon.data-v-ead0528a {
+  -webkit-animation: gradient-data-v-ead0528a 5s ease infinite;
+          animation: gradient-data-v-ead0528a 5s ease infinite;
+}
+@-webkit-keyframes gradient-data-v-ead0528a {
+0% {
+    background-position: 0% 50%;
+}
+50% {
+    background-position: 100% 50%;
+}
+100% {
+    background-position: 0% 50%;
+}
+}
+@keyframes gradient-data-v-ead0528a {
+0% {
+    background-position: 0% 50%;
+}
+50% {
+    background-position: 100% 50%;
+}
+100% {
+    background-position: 0% 50%;
+}
+}

@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "",
+  "usingComponents": {
+    "component-layout": "/pages/design/components/layout/layout",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-banner": "/components/slider/slider",
+    "component-goods-list": "/components/goods-list/goods-list",
+    "component-shop-header": "/pages/plugins/shop/components/shop-header/shop-header"
+  }
+}

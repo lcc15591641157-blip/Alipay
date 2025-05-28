@@ -1,0 +1,4 @@
+.secret-value-data .value-title {
+    width: calc(100% - 160rpx);
+}
+

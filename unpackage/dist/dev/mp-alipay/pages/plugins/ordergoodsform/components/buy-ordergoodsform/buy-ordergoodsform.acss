@@ -1,0 +1,19 @@
+
+.plugins-ordergoodsform-buy .item {
+    height: 72rpx;
+}
+.plugins-ordergoodsform-buy .item .title {
+    width: 134rpx;
+    left: 0;
+    bottom: 8rpx;
+}
+.plugins-ordergoodsform-buy .item .value {
+    width: calc(100% - 140rpx);
+    left: 140rpx;
+    bottom: 0;
+}
+.plugins-ordergoodsform-buy .item .value input {
+    height: 50rpx;
+    line-height: 50rpx;
+}
+

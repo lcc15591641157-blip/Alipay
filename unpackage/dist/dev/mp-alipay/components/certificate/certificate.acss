@@ -1,0 +1,16 @@
+
+.certificate-popup.data-v-3fc82434 {
+    padding: 36rpx;
+    position: relative;
+}
+.certificate-popup .close.data-v-3fc82434 {
+    position: absolute;
+    top: 36rpx;
+    right: 36rpx;
+    z-index: 2;
+}
+.business-type-data .item .icon.data-v-3fc82434 {
+    height: 80rpx !important;
+    max-width: 100%;
+}
+

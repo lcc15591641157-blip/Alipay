@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "component-diy-tabs": "/pages/diy/components/diy/tabs",
+    "component-diycarousel": "/pages/diy/components/diy/carousel"
+  }
+}

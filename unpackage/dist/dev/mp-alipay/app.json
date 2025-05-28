@@ -1,0 +1,588 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/goods-category/goods-category",
+    "pages/cart/cart",
+    "pages/user/user"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/diy",
+      "pages": [
+        "diy"
+      ]
+    },
+    {
+      "root": "pages/goods-detail",
+      "pages": [
+        "goods-detail"
+      ]
+    },
+    {
+      "root": "pages/login",
+      "pages": [
+        "login"
+      ]
+    },
+    {
+      "root": "pages/cart-page",
+      "pages": [
+        "cart-page"
+      ]
+    },
+    {
+      "root": "pages/buy",
+      "pages": [
+        "buy"
+      ]
+    },
+    {
+      "root": "pages/goods-search",
+      "pages": [
+        "goods-search"
+      ]
+    },
+    {
+      "root": "pages/goods-search-start",
+      "pages": [
+        "goods-search-start"
+      ]
+    },
+    {
+      "root": "pages/goods-comment",
+      "pages": [
+        "goods-comment"
+      ]
+    },
+    {
+      "root": "pages/user-address",
+      "pages": [
+        "user-address"
+      ]
+    },
+    {
+      "root": "pages/user-address-save",
+      "pages": [
+        "user-address-save"
+      ]
+    },
+    {
+      "root": "pages/user-order",
+      "pages": [
+        "user-order"
+      ]
+    },
+    {
+      "root": "pages/user-order-detail",
+      "pages": [
+        "user-order-detail"
+      ]
+    },
+    {
+      "root": "pages/pay",
+      "pages": [
+        "merchant-pay"
+      ]
+    },
+    {
+      "root": "pages/user-order-comments",
+      "pages": [
+        "user-order-comments"
+      ]
+    },
+    {
+      "root": "pages/user-favor",
+      "pages": [
+        "user-favor"
+      ]
+    },
+    {
+      "root": "pages/user-goods-comments",
+      "pages": [
+        "user-goods-comments"
+      ]
+    },
+    {
+      "root": "pages/user-goods-comments-form",
+      "pages": [
+        "user-goods-comments-form"
+      ]
+    },
+    {
+      "root": "pages/message",
+      "pages": [
+        "message"
+      ]
+    },
+    {
+      "root": "pages/user-integral",
+      "pages": [
+        "user-integral"
+      ]
+    },
+    {
+      "root": "pages/user-goods-browse",
+      "pages": [
+        "user-goods-browse"
+      ]
+    },
+    {
+      "root": "pages/user-orderaftersale",
+      "pages": [
+        "user-orderaftersale"
+      ]
+    },
+    {
+      "root": "pages/user-orderaftersale-detail",
+      "pages": [
+        "user-orderaftersale-detail"
+      ]
+    },
+    {
+      "root": "pages/extraction-address",
+      "pages": [
+        "extraction-address"
+      ]
+    },
+    {
+      "root": "pages/common/open-setting-location",
+      "pages": [
+        "open-setting-location"
+      ]
+    },
+    {
+      "root": "pages/customview",
+      "pages": [
+        "customview"
+      ]
+    },
+    {
+      "root": "pages/design",
+      "pages": [
+        "design"
+      ]
+    },
+    {
+      "root": "pages/paytips",
+      "pages": [
+        "paytips"
+      ]
+    },
+    {
+      "root": "pages/paylog-list",
+      "pages": [
+        "paylog-list"
+      ]
+    },
+    {
+      "root": "pages/paylog-detail",
+      "pages": [
+        "paylog-detail"
+      ]
+    },
+    {
+      "root": "pages/web-view",
+      "pages": [
+        "web-view"
+      ]
+    },
+    {
+      "root": "pages/error",
+      "pages": [
+        "error"
+      ]
+    },
+    {
+      "root": "pages/article-category",
+      "pages": [
+        "article-category"
+      ]
+    },
+    {
+      "root": "pages/article-detail",
+      "pages": [
+        "article-detail"
+      ]
+    },
+    {
+      "root": "pages/setup",
+      "pages": [
+        "setup"
+      ]
+    },
+    {
+      "root": "pages/personal",
+      "pages": [
+        "personal"
+      ]
+    },
+    {
+      "root": "pages/logout",
+      "pages": [
+        "logout"
+      ]
+    },
+    {
+      "root": "pages/password",
+      "pages": [
+        "password"
+      ]
+    },
+    {
+      "root": "pages/about",
+      "pages": [
+        "about"
+      ]
+    },
+    {
+      "root": "pages/plugins/seckill",
+      "pages": [
+        "index/index"
+      ]
+    },
+    {
+      "root": "pages/plugins/coupon",
+      "pages": [
+        "index/index",
+        "detail/detail",
+        "shop/shop",
+        "user/user"
+      ]
+    },
+    {
+      "root": "pages/plugins/membershiplevelvip",
+      "pages": [
+        "index/index",
+        "buy/buy",
+        "user/user",
+        "order/order",
+        "order-detail/order-detail",
+        "profit/profit",
+        "profit-detail/profit-detail",
+        "poster/poster",
+        "team/team",
+        "member-code/member-code"
+      ]
+    },
+    {
+      "root": "pages/plugins/distribution",
+      "pages": [
+        "user/user",
+        "order/order",
+        "order-detail/order-detail",
+        "profit/profit",
+        "profit-detail/profit-detail",
+        "team/team",
+        "map/map",
+        "recommend-list/recommend-list",
+        "recommend-detail/recommend-detail",
+        "recommend-form/recommend-form",
+        "poster/poster",
+        "extraction/extraction",
+        "extraction-apply/extraction-apply",
+        "extraction-order/extraction-order",
+        "extraction-switch/extraction-switch",
+        "introduce/introduce",
+        "promotion-user/promotion-user",
+        "promotion-order/promotion-order",
+        "visit-list/visit-list",
+        "visit-form/visit-form"
+      ]
+    },
+    {
+      "root": "pages/plugins/wallet",
+      "pages": [
+        "user/user",
+        "recharge/recharge",
+        "cash-auth/cash-auth",
+        "cash-create/cash-create",
+        "wallet-log-detail/wallet-log-detail",
+        "user-recharge-detail/user-recharge-detail",
+        "user-cash-detail/user-cash-detail",
+        "user-transfer-detail/user-transfer-detail",
+        "payment-code/payment-code",
+        "transfer/transfer"
+      ]
+    },
+    {
+      "root": "pages/plugins/excellentbuyreturntocash",
+      "pages": [
+        "profit/profit",
+        "profit-detail/profit-detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/weixinliveplayer",
+      "pages": [
+        "index/index",
+        "search/search",
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/exchangerate",
+      "pages": [
+        "currency/currency"
+      ]
+    },
+    {
+      "root": "pages/plugins/invoice",
+      "pages": [
+        "invoice/invoice",
+        "invoice-detail/invoice-detail",
+        "invoice-saveinfo/invoice-saveinfo",
+        "order/order",
+        "recharge/recharge"
+      ]
+    },
+    {
+      "root": "pages/plugins/signin",
+      "pages": [
+        "user/user",
+        "detail/detail",
+        "user-qrcode-detail/user-qrcode-detail",
+        "user-qrcode-saveinfo/user-qrcode-saveinfo",
+        "user-coming-list/user-coming-list"
+      ]
+    },
+    {
+      "root": "pages/plugins/points",
+      "pages": [
+        "index/index",
+        "scan/scan"
+      ]
+    },
+    {
+      "root": "pages/plugins/brand",
+      "pages": [
+        "index/index"
+      ]
+    },
+    {
+      "root": "pages/plugins/shop",
+      "pages": [
+        "index/index",
+        "detail/detail",
+        "search/search",
+        "design/design",
+        "favor/favor",
+        "license/license",
+        "check/check"
+      ]
+    },
+    {
+      "root": "pages/plugins/activity",
+      "pages": [
+        "index/index",
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/label",
+      "pages": [
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/blog",
+      "pages": [
+        "index/index",
+        "search/search",
+        "detail/detail",
+        "comments/comments",
+        "user-list/user-list",
+        "form/form"
+      ]
+    },
+    {
+      "root": "pages/plugins/express",
+      "pages": [
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/realstore",
+      "pages": [
+        "index/index",
+        "search/search",
+        "detail/detail",
+        "favor/favor",
+        "orderallot-list/orderallot-list",
+        "orderallot-detail/orderallot-detail",
+        "batchorder-list/batchorder-list",
+        "frequencycard-list/frequencycard-list",
+        "frequencycard-used/frequencycard-used",
+        "check/check"
+      ]
+    },
+    {
+      "root": "pages/plugins/binding",
+      "pages": [
+        "index/index",
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/delivery",
+      "pages": [
+        "order/order",
+        "order-detail/order-detail",
+        "logistics/logistics"
+      ]
+    },
+    {
+      "root": "pages/plugins/ask",
+      "pages": [
+        "index/index",
+        "detail/detail",
+        "form/form",
+        "user-detail/user-detail",
+        "user-list/user-list",
+        "goods-list/goods-list",
+        "comments/comments"
+      ]
+    },
+    {
+      "root": "pages/plugins/intellectstools",
+      "pages": [
+        "goods-comments/goods-comments"
+      ]
+    },
+    {
+      "root": "pages/plugins/scanpay",
+      "pages": [
+        "index/index",
+        "tips/tips"
+      ]
+    },
+    {
+      "root": "pages/plugins/thirdpartylogin",
+      "pages": [
+        "index/index"
+      ]
+    },
+    {
+      "root": "pages/plugins/magic",
+      "pages": [
+        "detail/detail"
+      ]
+    },
+    {
+      "root": "pages/plugins/ordergoodsform",
+      "pages": [
+        "order/order"
+      ]
+    },
+    {
+      "root": "pages/plugins/coin",
+      "pages": [
+        "user/user",
+        "recharge/recharge",
+        "recharge-pay/recharge-pay",
+        "convert/convert",
+        "cash/cash",
+        "detail/detail",
+        "transfer/transfer",
+        "transfer-list/transfer-list",
+        "transaction-list/transaction-list",
+        "cash-list/cash-list",
+        "convert-list/convert-list",
+        "recharge-list/recharge-list",
+        "collection/collection"
+      ]
+    },
+    {
+      "root": "pages/plugins/antifakecode",
+      "pages": [
+        "index/index"
+      ]
+    },
+    {
+      "root": "pages/plugins/givegift",
+      "pages": [
+        "goods/goods",
+        "gift/gift",
+        "gift-detail/gift-detail",
+        "code/code",
+        "receive/receive"
+      ]
+    },
+    {
+      "root": "pages/plugins/giftcard",
+      "pages": [
+        "index/index",
+        "form/form"
+      ]
+    },
+    {
+      "root": "pages/plugins/orderresources",
+      "pages": [
+        "orderannex/orderannex"
+      ]
+    },
+    {
+      "root": "pages/plugins/form",
+      "pages": [
+        "check/check"
+      ]
+    },
+    {
+      "root": "pages/plugins/allocation",
+      "pages": [
+        "cashier/cashier"
+      ]
+    },
+    {
+      "root": "pages/plugins/hospital",
+      "pages": [
+        "prescription/prescription",
+        "patient/patient",
+        "patient-list/patient-list"
+      ]
+    },
+    {
+      "root": "pages/plugins/certificate",
+      "pages": [
+        "userauth/userauth",
+        "userauth-saveinfo/userauth-saveinfo",
+        "userauth-detail/userauth-detail"
+      ]
+    }
+  ],
+  "window": {
+    "defaultTitle": "ShopXO",
+    "titleBarColor": "#ffffff",
+    "backgroundColor": "#f8f8f8"
+  },
+  "tabBar": {
+    "textColor": "transparent",
+    "selectedColor": "transparent",
+    "backgroundColor": "transparent",
+    "items": [
+      {
+        "pagePath": "pages/index/index"
+      },
+      {
+        "pagePath": "pages/goods-category/goods-category"
+      },
+      {
+        "pagePath": "pages/cart/cart"
+      },
+      {
+        "pagePath": "pages/user/user"
+      }
+    ]
+  },
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "all",
+      "packages": [
+        "pages/goods-detail"
+      ]
+    }
+  },
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "plugin-wrapper": "/plugin-wrapper"
+  }
+}

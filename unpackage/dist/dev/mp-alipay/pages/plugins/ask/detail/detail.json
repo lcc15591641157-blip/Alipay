@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "mp-html": "/uni_modules/mp-html/components/mp-html/mp-html",
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-goods-list": "/components/goods-list/goods-list",
+    "component-ask-comments": "/pages/plugins/ask/components/ask-comments/ask-comments"
+  }
+}

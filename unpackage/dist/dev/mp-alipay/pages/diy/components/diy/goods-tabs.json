@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "component-diy-modules-tabs-view": "/pages/diy/components/diy/modules/tabs-view",
+    "component-diy-goods-list": "/pages/diy/components/diy/goods-list"
+  }
+}

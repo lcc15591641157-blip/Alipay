@@ -1,0 +1,10 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "image-empty": "/pages/diy/components/diy/modules/image-empty",
+    "img-or-icon-or-text": "/pages/diy/components/diy/modules/img-or-icon-or-text",
+    "subscript-index": "/pages/diy/components/diy/modules/subscript/index"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "uni-popup": "/uni_modules/uni-popup/components/uni-popup/uni-popup",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-payment": "/components/payment/payment"
+  }
+}

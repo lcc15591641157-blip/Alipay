@@ -1,0 +1,10 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-lang-switch": "/components/lang-switch/lang-switch"
+  }
+}

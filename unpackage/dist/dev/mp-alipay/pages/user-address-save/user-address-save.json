@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": false,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-region-picker": "/pages/common/components/region-picker/region-picker",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-choice-location": "/components/choice-location/choice-location"
+  }
+}

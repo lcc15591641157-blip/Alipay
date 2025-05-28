@@ -1,0 +1,14 @@
+
+.nav-child .item.data-v-0c1793d4 {
+    height: 60rpx;
+    line-height: 60rpx;
+    padding: 0 30rpx;
+    min-width: 84rpx;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.transfer-item .name.data-v-0c1793d4 {
+    min-width: 112rpx;
+}
+

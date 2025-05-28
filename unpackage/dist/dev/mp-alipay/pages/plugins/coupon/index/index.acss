@@ -1,0 +1,27 @@
+/**
+ * 领券中心
+ */
+.plugins-coupon-container.data-v-30df1518 {
+    padding-top: 408rpx;
+    height: calc(100vh - 500rpx - 25px - 5px);
+}
+.coupon-content.data-v-30df1518 {
+    border-top: 42rpx solid #fff;
+    border-radius: 32rpx 32rpx 0 0;
+    min-height: calc(100% - 42rpx);
+}
+.coupon-content .item.data-v-30df1518 {
+    padding: 0 24rpx 24rpx 24rpx;
+}
+.popup-btn.data-v-30df1518 {
+    border: 2rpx solid #FF6E01;
+    color: #FF6E01;
+    border-radius: 22px;
+    font-size: 32rpx;
+    padding: 20rpx 0;
+}
+@media screen and (min-width: 960px) {
+.plugins-coupon-container.data-v-30df1518 {
+}
+}
+

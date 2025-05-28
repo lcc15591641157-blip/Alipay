@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-user-signin": "/pages/plugins/signin/components/user-signin/user-signin",
+    "component-user-qrcode": "/pages/plugins/signin/components/user-qrcode/user-qrcode"
+  }
+}

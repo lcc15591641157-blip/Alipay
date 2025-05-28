@@ -1,0 +1,25 @@
+
+.agreement-page.data-v-6d01bb44 {
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 100vh;
+    padding: 40rpx;
+}
+.agreement-content.data-v-6d01bb44 {
+    padding: 40rpx;
+    position: absolute;
+    top: 15%;
+    width: calc(100% - 160rpx);
+}
+.agreement-content .logo.data-v-6d01bb44 {
+    width: 160rpx;
+    height: 160rpx;
+}
+.agreement-content .content-desc.data-v-6d01bb44 {
+    line-height: 46rpx;
+    max-height: calc(30vh);
+    overflow-y: auto;
+}
+.agreement-content .buttom .btn.data-v-6d01bb44 {
+    min-width: 200rpx;
+}
+

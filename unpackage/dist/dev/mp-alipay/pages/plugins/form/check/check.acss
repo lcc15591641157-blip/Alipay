@@ -1,0 +1,22 @@
+
+input.check-value.data-v-43ba0bfe {
+    height: 100rpx;
+    line-height: 100rpx;
+    font-size: 44rpx;
+}
+.page-content.data-v-43ba0bfe {
+    padding-top: 12vh;
+}
+.refresh-submit.data-v-43ba0bfe {
+    width: 140rpx;
+    height: 140rpx;
+    line-height: 140rpx;
+}
+.data-list .item .icon.data-v-43ba0bfe {
+    width: 100rpx;
+    height: 100rpx;
+}
+.data-list .item .right.data-v-43ba0bfe {
+    width: calc(100% - 120rpx);
+}
+

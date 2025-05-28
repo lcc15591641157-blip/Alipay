@@ -1,0 +1,15 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "transparentTitle": "always",
+  "titlePenetrate": "YES",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "uni-notice-bar": "/uni_modules/uni-notice-bar/components/uni-notice-bar/uni-notice-bar",
+    "component-common": "/components/common/common",
+    "component-quick-nav": "/components/quick-nav/quick-nav",
+    "component-badge": "/components/badge/badge",
+    "component-copyright": "/components/copyright/copyright",
+    "component-online-service": "/components/online-service/online-service"
+  }
+}

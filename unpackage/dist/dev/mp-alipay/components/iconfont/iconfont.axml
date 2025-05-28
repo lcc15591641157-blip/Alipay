@@ -1,0 +1,1 @@
+<view class="{{((('iconfont-container')+' '+'data-v-1c869b04')+' '+propClass)}}" style="{{('display:'+propContainerDisplay+';')}}"><text data-event-opts="{{[['tap',[['$emit',['click','$event']]]]]}}" class="{{((('iconfont')+' '+'data-v-1c869b04')+' '+name)}}" style="{{'color:'+(color)+';'+('font-size:'+(size)+';')}}" onTap="__e"></text></view>

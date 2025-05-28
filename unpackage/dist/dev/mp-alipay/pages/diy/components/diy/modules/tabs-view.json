@@ -1,0 +1,9 @@
+{
+  "component": true,
+  "styleIsolation": "apply-shared",
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-popup": "/components/popup/popup",
+    "image-empty": "/pages/diy/components/diy/modules/image-empty"
+  }
+}

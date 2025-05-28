@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-common": "/components/common/common",
+    "component-no-data": "/components/no-data/no-data",
+    "component-bottom-line": "/components/bottom-line/bottom-line",
+    "component-goods-spec-choice": "/components/goods-spec-choice/goods-spec-choice",
+    "component-goods-buy": "/components/goods-buy/goods-buy",
+    "component-badge": "/components/badge/badge"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "defaultTitle": "",
+  "pullRefresh": true,
+  "usingComponents": {
+    "iconfont": "/components/iconfont/iconfont",
+    "component-buy-ordergoodsform": "/pages/plugins/ordergoodsform/components/buy-ordergoodsform/buy-ordergoodsform",
+    "component-common": "/components/common/common",
+    "component-popup": "/components/popup/popup",
+    "component-no-data": "/components/no-data/no-data",
+    "component-time-select": "/pages/common/components/time-select/time-select",
+    "component-payment": "/components/payment/payment"
+  }
+}

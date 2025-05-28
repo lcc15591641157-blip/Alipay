@@ -1,0 +1,21 @@
+
+.nav-child .item.data-v-1d499948 {
+    height: 60rpx;
+    line-height: 60rpx;
+    padding: 0 30rpx;
+    min-width: 84rpx;
+}
+.payment-list .item.data-v-1d499948 {
+    width: 50%;
+}
+.payment-list .item-content.data-v-1d499948 {
+    padding: 20rpx 10rpx;
+}
+.payment-list .item-content image.data-v-1d499948 {
+    width: 50rpx;
+    height: 50rpx !important;
+}
+.recharge-item .name.data-v-1d499948 {
+    min-width: 112rpx;
+}
+

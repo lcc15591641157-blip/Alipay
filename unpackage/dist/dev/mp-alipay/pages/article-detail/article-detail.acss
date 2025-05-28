@@ -1,0 +1,4 @@
+.last-next-data .item {
+    width: calc(100% - 120rpx);
+}
+
