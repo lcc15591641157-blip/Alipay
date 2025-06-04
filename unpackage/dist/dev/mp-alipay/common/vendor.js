@@ -3451,9 +3451,9 @@ module.exports = _createClass, module.exports.__esModule = true, module.exports[
 /***/ }),
 
 /***/ 1575:
-/*!**************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/common/js/common/common.js ***!
-  \**************************************************************************************/
+/*!***************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/common/js/common/common.js ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -4312,9 +4312,9 @@ exports.get_swiper_translation_list = get_swiper_translation_list;
 /***/ }),
 
 /***/ 1588:
-/*!***************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-icons/components/uni-icons/icons.js ***!
-  \***************************************************************************************************************/
+/*!****************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-icons/components/uni-icons/icons.js ***!
+  \****************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -5352,9 +5352,9 @@ module.exports = _toConsumableArray, module.exports.__esModule = true, module.ex
 /***/ }),
 
 /***/ 1631:
-/*!************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/mp-html/components/mp-html/parser.js ***!
-  \************************************************************************************************************/
+/*!*************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/mp-html/components/mp-html/parser.js ***!
+  \*************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -6477,9 +6477,9 @@ module.exports = _arrayWithoutHoles, module.exports.__esModule = true, module.ex
 /***/ }),
 
 /***/ 1765:
-/*!************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/wmf-code/js_sdk/index.js ***!
-  \************************************************************************************************/
+/*!*************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/wmf-code/js_sdk/index.js ***!
+  \*************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7301,9 +7301,9 @@ exports.BarCode = BarCode;
 /***/ }),
 
 /***/ 1766:
-/*!*************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/wmf-code/common/helper.js ***!
-  \*************************************************************************************************/
+/*!**************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/wmf-code/common/helper.js ***!
+  \**************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7379,9 +7379,9 @@ function platform() {
 /***/ }),
 
 /***/ 1777:
-/*!****************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/index.js ***!
-  \****************************************************************************************************************************************/
+/*!*****************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/index.js ***!
+  \*****************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7406,9 +7406,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 1778:
-/*!***************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/en.json ***!
-  \***************************************************************************************************************************************/
+/*!****************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/en.json ***!
+  \****************************************************************************************************************************/
 /*! exports provided: uni-datetime-picker.selectDate, uni-datetime-picker.selectTime, uni-datetime-picker.selectDateTime, uni-datetime-picker.startDate, uni-datetime-picker.endDate, uni-datetime-picker.startTime, uni-datetime-picker.endTime, uni-datetime-picker.ok, uni-datetime-picker.clear, uni-datetime-picker.cancel, uni-datetime-picker.year, uni-datetime-picker.month, uni-calender.MON, uni-calender.TUE, uni-calender.WED, uni-calender.THU, uni-calender.FRI, uni-calender.SAT, uni-calender.SUN, uni-calender.confirm, default */
 /***/ (function(module) {
 
@@ -7417,9 +7417,9 @@ module.exports = JSON.parse("{\"uni-datetime-picker.selectDate\":\"select date\"
 /***/ }),
 
 /***/ 1779:
-/*!********************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/zh-Hans.json ***!
-  \********************************************************************************************************************************************/
+/*!*********************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/zh-Hans.json ***!
+  \*********************************************************************************************************************************/
 /*! exports provided: uni-datetime-picker.selectDate, uni-datetime-picker.selectTime, uni-datetime-picker.selectDateTime, uni-datetime-picker.startDate, uni-datetime-picker.endDate, uni-datetime-picker.startTime, uni-datetime-picker.endTime, uni-datetime-picker.ok, uni-datetime-picker.clear, uni-datetime-picker.cancel, uni-datetime-picker.year, uni-datetime-picker.month, uni-calender.SUN, uni-calender.MON, uni-calender.TUE, uni-calender.WED, uni-calender.THU, uni-calender.FRI, uni-calender.SAT, uni-calender.confirm, default */
 /***/ (function(module) {
 
@@ -7428,9 +7428,9 @@ module.exports = JSON.parse("{\"uni-datetime-picker.selectDate\":\"选择日期\
 /***/ }),
 
 /***/ 1780:
-/*!********************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/zh-Hant.json ***!
-  \********************************************************************************************************************************************/
+/*!*********************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-datetime-picker/components/uni-datetime-picker/i18n/zh-Hant.json ***!
+  \*********************************************************************************************************************************/
 /*! exports provided: uni-datetime-picker.selectDate, uni-datetime-picker.selectTime, uni-datetime-picker.selectDateTime, uni-datetime-picker.startDate, uni-datetime-picker.endDate, uni-datetime-picker.startTime, uni-datetime-picker.endTime, uni-datetime-picker.ok, uni-datetime-picker.clear, uni-datetime-picker.cancel, uni-datetime-picker.year, uni-datetime-picker.month, uni-calender.SUN, uni-calender.MON, uni-calender.TUE, uni-calender.WED, uni-calender.THU, uni-calender.FRI, uni-calender.SAT, uni-calender.confirm, default */
 /***/ (function(module) {
 
@@ -7439,9 +7439,9 @@ module.exports = JSON.parse("{\"uni-datetime-picker.selectDate\":\"選擇日期\
 /***/ }),
 
 /***/ 1781:
-/*!**********************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-datetime-picker/components/uni-datetime-picker/util.js ***!
-  \**********************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-datetime-picker/components/uni-datetime-picker/util.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -7971,9 +7971,9 @@ module.exports = _nonIterableSpread, module.exports.__esModule = true, module.ex
 /***/ }),
 
 /***/ 1913:
-/*!******************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/x-skeleton/components/x-skeleton/x-skeleton-configs.js ***!
-  \******************************************************************************************************************************/
+/*!*******************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/x-skeleton/components/x-skeleton/x-skeleton-configs.js ***!
+  \*******************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -14783,9 +14783,9 @@ internalMixin(Vue);
 /***/ }),
 
 /***/ 2155:
-/*!**********************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-swipe-action/components/uni-swipe-action-item/mpwxs.js ***!
-  \**********************************************************************************************************************************/
+/*!***********************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-swipe-action/components/uni-swipe-action-item/mpwxs.js ***!
+  \***********************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -14803,9 +14803,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 2156:
-/*!*************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-swipe-action/components/uni-swipe-action-item/bindingx.js ***!
-  \*************************************************************************************************************************************/
+/*!**************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-swipe-action/components/uni-swipe-action-item/bindingx.js ***!
+  \**************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -14823,9 +14823,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 2157:
-/*!************************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-swipe-action/components/uni-swipe-action-item/mpother.js ***!
-  \************************************************************************************************************************************/
+/*!*************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-swipe-action/components/uni-swipe-action-item/mpother.js ***!
+  \*************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -15078,9 +15078,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 22:
-/*!**********************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/pages.json ***!
-  \**********************************************************************/
+/*!***********************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/pages.json ***!
+  \***********************************************************/
 /*! no static exports found */
 /***/ (function(module, exports) {
 
@@ -15089,9 +15089,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 2207:
-/*!***********************************************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/uni_modules/uni-transition/components/uni-transition/createAnimation.js ***!
-  \***********************************************************************************************************************************/
+/*!************************************************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/uni_modules/uni-transition/components/uni-transition/createAnimation.js ***!
+  \************************************************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24217,9 +24217,9 @@ module.exports = _isNativeReflectConstruct, module.exports.__esModule = true, mo
 /***/ }),
 
 /***/ 39:
-/*!***************************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/pages.json?{"type":"origin-pages-json"} ***!
-  \***************************************************************************************************/
+/*!****************************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/pages.json?{"type":"origin-pages-json"} ***!
+  \****************************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -24441,7 +24441,9 @@ var _default = {
     "pages": [{
       "path": "merchant-pay",
       "style": {
-        "enablePullDownRefresh": true,
+        "enablePullDownRefresh": false,
+        "transparentTitle": "always",
+        "titlePenetrate": "YES",
         "navigationBarTitleText": "向商家付款"
       }
     }]
@@ -25719,9 +25721,9 @@ module.exports = _slicedToArray, module.exports.__esModule = true, module.export
 /***/ }),
 
 /***/ 40:
-/*!**************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/pages.json?{"type":"stat"} ***!
-  \**************************************************************************************/
+/*!***************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/pages.json?{"type":"stat"} ***!
+  \***************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -25740,9 +25742,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 41:
-/*!***********************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/common/js/lib/base64.js ***!
-  \***********************************************************************************/
+/*!************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/common/js/lib/base64.js ***!
+  \************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -28037,9 +28039,9 @@ module.exports = Array.isArray || function (arr) {
 /***/ }),
 
 /***/ 46:
-/*!***************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/locale/index.js ***!
-  \***************************************************************************/
+/*!****************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/locale/index.js ***!
+  \****************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -30390,9 +30392,9 @@ VueI18n.version = '8.28.2';
 /***/ }),
 
 /***/ 48:
-/*!**************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/locale/zh.json ***!
-  \**************************************************************************/
+/*!***************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/locale/zh.json ***!
+  \***************************************************************/
 /*! exports provided: language, common, client, pages, login, user-order-detail, setup, article-category, article-detail, buy, agreement, open-setting-location, customview, error, extraction-address, goods-category, goods-comment, goods-detail, goods-search, index, logout, paytips, personal, detail, form, goods-list, user-detail, search, user-list, shop, user, logistics, order, order-detail, extraction, extraction-apply, extraction-order, extraction-switch, introduce, map, poster, profit, profit-detail, promotion-order, promotion-user, recommend-detail, recommend-form, recommend-list, team, visit-form, visit-list, goods-comments, invoice, invoice-detail, invoice-saveinfo, member-code, batchorder-list, frequencycard-list, frequencycard-used, orderallot-detail, orderallot-list, tips, design, user-coming-list, user-qrcode-detail, user-qrcode-saveinfo, cash-auth, cash-create, payment-code, recharge, transfer, user-cash-detail, user-recharge-detail, user-transfer-detail, wallet-log-detail, user-address, user-address-save, user-order, user-order-comments, user-orderaftersale, user-orderaftersale-detail, ask-comments, ask-comments-goods, binding-list, bottom-line, cart, coupon-card, goods-batch-buy, goods-buy, nav-more, no-data, online-service, payment, realstore-cart, share-popup, user-qrcode, switch, time-select, upload, user-base, user-cash, user-recharge, wallet-log, shopxo-uniapp, password, cash, cash-list, collection, convert, convert-list, recharge-list, recharge-pay, transaction-list, transfer-list, user-goods-comments, giftcard-index, givegift-gift, certificate-userauth, default */
 /***/ (function(module) {
 
@@ -30401,9 +30403,9 @@ module.exports = JSON.parse("{\"language\":{\"zh\":\"简体中文\",\"en\":\"英
 /***/ }),
 
 /***/ 49:
-/*!**************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/locale/en.json ***!
-  \**************************************************************************/
+/*!***************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/locale/en.json ***!
+  \***************************************************************/
 /*! exports provided: language, common, client, pages, login, user-order-detail, setup, article-category, article-detail, buy, agreement, open-setting-location, customview, error, extraction-address, goods-category, goods-comment, goods-detail, goods-search, index, logout, paytips, personal, detail, form, goods-list, user-detail, search, user-list, shop, user, logistics, order, order-detail, extraction, extraction-apply, extraction-order, extraction-switch, introduce, map, poster, profit, profit-detail, promotion-order, promotion-user, recommend-detail, recommend-form, recommend-list, team, visit-form, visit-list, goods-comments, invoice, invoice-detail, invoice-saveinfo, member-code, batchorder-list, frequencycard-list, frequencycard-used, orderallot-detail, orderallot-list, tips, design, user-coming-list, user-qrcode-detail, user-qrcode-saveinfo, cash-auth, cash-create, payment-code, recharge, transfer, user-cash-detail, user-recharge-detail, user-transfer-detail, wallet-log-detail, user-address, user-address-save, user-order, user-order-comments, user-orderaftersale, user-orderaftersale-detail, ask-comments, ask-comments-goods, binding-list, bottom-line, cart, copyright, coupon-card, goods-batch-buy, goods-buy, nav-more, no-data, online-service, payment, realstore-cart, share-popup, user-qrcode, switch, time-select, upload, user-base, user-cash, user-recharge, wallet-log, shopxo-uniapp, password, cash, cash-list, collection, convert, convert-list, recharge-list, recharge-pay, transaction-list, transfer-list, user-goods-comments, giftcard-index, givegift-gift, certificate-userauth, default */
 /***/ (function(module) {
 
@@ -30558,9 +30560,9 @@ function normalizeComponent (
 /***/ }),
 
 /***/ 53:
-/*!************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/common/js/common/base.js ***!
-  \************************************************************************************/
+/*!*************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/common/js/common/base.js ***!
+  \*************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 
@@ -30658,9 +30660,9 @@ exports.default = _default;
 /***/ }),
 
 /***/ 54:
-/*!*************************************************************************************!*\
-  !*** C:/Users/Administrator/Desktop/代码/支付宝/shopxo-uniapp/common/js/common/share.js ***!
-  \*************************************************************************************/
+/*!**************************************************************************!*\
+  !*** C:/Users/Administrator/Desktop/代码/Alipay/common/js/common/share.js ***!
+  \**************************************************************************/
 /*! no static exports found */
 /***/ (function(module, exports, __webpack_require__) {
 

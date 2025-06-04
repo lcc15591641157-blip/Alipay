@@ -1,3 +1,11 @@
 {
-  "modes": []
+  "modes": [
+    {
+      "title": "向商家付款",
+      "page": "pages/pay/merchant-pay",
+      "launchMode": "common",
+      "debugAppxSceneCode": "null",
+      "pageQuery": ""
+    }
+  ]
 }

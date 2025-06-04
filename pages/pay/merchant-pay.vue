@@ -1,5 +1,5 @@
 <template>
-    <view :class="theme_view">
+    <view class="theme_view">
         <view class="top_box">
             <view class=""> m_id:{{ m_id }} </view>
             <view class="color-666"> userId：{{ userId }} </view>
@@ -26,27 +26,37 @@
                 userId: '',
                 Merchanttxt: '',
                 addresstxt: '',
+                openId:""
             };
         },
 
-        onLoad(params) {
+        async onLoad(params) {
             // 调用公共事件方法
             // app.globalData.page_event_onload_handle(params);
+            const codeResult = await uni.login();
+            console.log(codeResult,"codeResult")
+            if(codeResult[0]){
+                console.log("获取登录失败")
+                return;
+            }
+            let than=this
+            uni.request({
+                url: "http://192.168.1.20:48080/app-api/member/auth/ali-mini-app-login",
+                method: "POST",
+                data: { code: codeResult[1].authCode },
+                dataType: "json",
+                success: (res) => {
+                    than.setData({
+                        openId:res.data
+                    })
+                },
+                fail: () => {
+                  
+                },
+            });
         },
-
         onShow() {
-            // 调用公共事件方法
-            // app.globalData.page_event_onshow_handle();
-            // 数据加载
-            this.init();
-            // 初始化配置
-            // this.init_config();
-            // 公共onshow事件
-            // if ((this.$refs.common || null) != null) {
-            //     this.$refs.common.on_show();
-            // }
-            // 分享菜单处理
-            // app.globalData.page_share_handle();
+          this.init();
         },
 
         methods: {
@@ -97,6 +107,12 @@
     };
 </script>
 <style scoped>
+	.theme_view{
+		width: 100%;
+		padding-top: 150rpx ;
+		min-height: 100%;
+		background: #F8F8F8 url(https://youxd-image.oss-cn-beijing.aliyuncs.com/app/jianbiantoubu%402x%20%282%29.png) no-repeat top center / 100% auto;
+	}
     .top_box {
         margin: 30rpx 40rpx;
         font-family: PingFang SC, PingFang SC;

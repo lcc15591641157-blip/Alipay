@@ -291,7 +291,9 @@
                 {
                     "path": "merchant-pay",
                     "style": {
-                        "enablePullDownRefresh": true,
+                        "enablePullDownRefresh": false,
+												"transparentTitle": "always",
+												"titlePenetrate": "YES",
                         "navigationBarTitleText": "向商家付款"
                     }
                 }

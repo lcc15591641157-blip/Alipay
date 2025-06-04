@@ -3176,16 +3176,16 @@
             this.globalData.system_hide_tabbar();
 
             // 公共数据初始化
-            this.globalData.init_config();
+            // this.globalData.init_config();
 
             // 设置设备信息
-            this.globalData.set_system_info();
+            // this.globalData.set_system_info();
 
             // 参数处理+缓存
-            this.globalData.set_launch_cache_info(params);
+            // this.globalData.set_launch_cache_info(params);
 
             // 场景值
-            this.globalData.set_scene_data(params);
+            // this.globalData.set_scene_data(params);
         },
 
         // 从前台进入后台

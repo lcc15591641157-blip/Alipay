@@ -1,5 +1,7 @@
 {
   "defaultTitle": "向商家付款",
-  "pullRefresh": true,
+  "pullRefresh": false,
+  "transparentTitle": "always",
+  "titlePenetrate": "YES",
   "usingComponents": {}
 }
