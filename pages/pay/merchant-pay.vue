@@ -10,7 +10,7 @@
             <view class="title"> 支付金额</view>
             <view class="input_box">
                 <text class="icon">¥</text>
-                <input type="number" class="input" autocomplete="off" placeholder="请输入金额" name="verify" />
+                <input type="number" class="input" autocomplete="off" focus  placeholder="请输入金额" name="verify" />
             </view>
             <view class="but" type="default">付款</view>
         </view>
