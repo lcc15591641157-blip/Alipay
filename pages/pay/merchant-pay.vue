@@ -1,8 +1,6 @@
 <template>
     <view class="theme_view">
         <view class="top_box">
-            <view class=""> m_id:{{ m_id }} </view>
-            <view class="color-666"> userId：{{ userId }} </view>
             <view class=""> 付款给:{{ Merchanttxt }} </view>
             <view class="color-666"> 地址：{{ addresstxt }} </view>
         </view>
@@ -10,9 +8,9 @@
             <view class="title"> 支付金额</view>
             <view class="input_box">
                 <text class="icon">¥</text>
-                <input type="number" class="input" autocomplete="off" focus  placeholder="请输入金额" name="verify" />
+                <input type="number" class="input" placeholder-style="font-weight: 400;font-size: 32rpx;" autocomplete="off" focus placeholder="请输入金额" name="verify" :value="price" @input="search_input_blur_event" />
             </view>
-            <view class="but" type="default">付款</view>
+            <view class="but" type="default" @click="onConfirm">付款</view>
         </view>
     </view>
 </template>
@@ -22,41 +20,43 @@
         data() {
             return {
                 theme_view: '商家付款',
-                m_id: '',
+                storeId: '',
                 userId: '',
                 Merchanttxt: '',
                 addresstxt: '',
-                openId:""
+                openId: '',
+                price: '',
             };
         },
 
         async onLoad(params) {
             // 调用公共事件方法
-            // app.globalData.page_event_onload_handle(params);
-            const codeResult = await uni.login();
-            console.log(codeResult,"codeResult")
-            if(codeResult[0]){
-                console.log("获取登录失败")
-                return;
-            }
-            let than=this
-            uni.request({
-                url: "http://192.168.1.20:48080/app-api/member/auth/ali-mini-app-login",
-                method: "POST",
-                data: { code: codeResult[1].authCode },
-                dataType: "json",
+            uni.getAuthCode({
+                scopes: 'auth_user',
                 success: (res) => {
-                    than.setData({
-                        openId:res.data
-                    })
+                    const authCode = res.authCode;
+                    // 在服务端获取用户信息
+                    let than = this;
+                    uni.request({
+                        url: app.globalData.data.request_url + 'app-api/member/auth/ali-mini-app-login',
+                        method: 'POST',
+                        data: { code: authCode },
+                        dataType: 'json',
+                        success: (res) => {
+                            than.setData({
+                                openId: res.data.data,
+                            });
+                        },
+                        fail: () => {},
+                    });
                 },
-                fail: () => {
-                  
+                fail: (err) => {
+                    console.log('my.getAuthCode 调用失败', err);
                 },
             });
         },
         onShow() {
-          this.init();
+            this.init();
         },
 
         methods: {
@@ -71,7 +71,7 @@
                     let addressStrs = data2[3].split('+');
                     let Merchanttxt = this.utf8ArrayToString(new Uint8Array(MerchantStrs));
                     let addresstxt = this.utf8ArrayToString(new Uint8Array(addressStrs));
-                    this.m_id = data2[0];
+                    this.storeId = data2[0];
                     this.userId = data2[1];
                     this.Merchanttxt = Merchanttxt;
                     this.addresstxt = addresstxt;
@@ -103,16 +103,82 @@
                 }
                 return result;
             },
+            async onConfirm() {
+                if (!this.price || this.price <= 0) {
+                    app.globalData.showToast('请输入正确的提现金额');
+                    return;
+                }
+                let obj = {
+                    openId: this.openId,
+                    appType: 'ALIPAY',
+                    price: this.price * 100,
+                    storeId: this.storeId,
+                };
+                uni.request({
+                    url: app.globalData.data.request_url + 'app-api/pay/scanCode/payment',
+                    method: 'POST',
+                    data: { ...obj },
+                    dataType: 'json',
+                    success: (res) => {
+                        this.pay(res);
+                    },
+                    fail: (res) => {
+                        app.globalData.showToast(res.msg);
+                    },
+                });
+            },
+            pay(res) {
+                // 提交请求
+                if (res.code !== 0) {
+                    app.globalData.showToast('支付失败');
+                    return;
+                }
+                // 调用微信小程序支付
+                const payConfig = JSON.parse(res.data);
+                // 拉卡拉
+                uni.requestPayment({
+                    provider: 'ALIPAY',
+                    timeStamp: payConfig.time_stamp,
+                    nonceStr: payConfig.nonce_str,
+                    package: payConfig.package,
+                    signType: payConfig.sign_type,
+                    paySign: payConfig.pay_sign,
+                    success: (res) => {
+                        app.globalData.showToast('支付成功');
+                        setTimeout(() => {
+                            sheep.$router.go('/pages/index/index');
+                        }, 1000);
+                    },
+                    fail: (err) => {
+                        if (err.errMsg === 'requestPayment:fail cancel') {
+                            uni.request({
+                                url: app.globalData.data.request_url + 'system/mqtt/cancel?storeId=' + this.storeId,
+                                method: 'POST',
+                                dataType: 'json',
+                            });
+                            app.globalData.showToast('支付已手动取消');
+                        } else {
+                            app.globalData.showToast('支付失败');
+                        }
+                    },
+                });
+            },
+            // 搜索失去焦点事件
+            search_input_blur_event(e) {
+                this.setData({
+                    price: e.detail.value * 1 || 0,
+                });
+            },
         },
     };
 </script>
 <style scoped>
-	.theme_view{
-		width: 100%;
-		padding-top: 150rpx ;
-		min-height: 100%;
-		background: #F8F8F8 url(https://youxd-image.oss-cn-beijing.aliyuncs.com/app/jianbiantoubu%402x%20%282%29.png) no-repeat top center / 100% auto;
-	}
+    .theme_view {
+        width: 100%;
+        padding-top: 150rpx;
+        min-height: 100%;
+        background: #f8f8f8 url(https://youxd-image.oss-cn-beijing.aliyuncs.com/app/jianbiantoubu%402x%20%282%29.png) no-repeat top center / 100% auto;
+    }
     .top_box {
         margin: 30rpx 40rpx;
         font-family: PingFang SC, PingFang SC;
@@ -168,8 +234,8 @@
         height: 80rpx;
         line-height: 80rpx;
         font-family: PingFang SC, PingFang SC;
-        font-weight: 400;
-        font-size: 28rpx;
+        font-weight: 500;
+        font-size: 62rpx;
         line-height: 40rpx;
         text-align: left;
         font-style: normal;

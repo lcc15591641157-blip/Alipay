@@ -6,10 +6,10 @@
         globalData: {
             data: {
                 
-                qrCode:"",
+                qrCode:"https://www.yooxd.com?1-299-230+181+139+232+175+149+229+149+134+230+136+183-232+165+191+229+174+137+229+184+130",
                 // 基础配置
                 // 数据接口请求地址
-                request_url:'https://www.yooxd.com/',
+                request_url:'http://192.168.1.20:48080/',
 
                 // 静态资源地址（如系统根目录不在public目录下面请在静态地址后面加public目录、如：https://d1.shopxo.vip/public/）
                 static_url:'https://d1.shopxo.vip/',
