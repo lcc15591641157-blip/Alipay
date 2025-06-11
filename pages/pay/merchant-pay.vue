@@ -129,37 +129,34 @@
             },
             pay(res) {
                 // 提交请求
-                if (res.code !== 0) {
+                if (res.data.code === 500) {
                     app.globalData.showToast('支付失败');
                     return;
                 }
                 // 调用微信小程序支付
-                const payConfig = JSON.parse(res.data);
+                const payConfig = JSON.parse(res.data.data);
                 // 拉卡拉
-                uni.requestPayment({
-                    provider: 'ALIPAY',
-                    timeStamp: payConfig.time_stamp,
-                    nonceStr: payConfig.nonce_str,
-                    package: payConfig.package,
-                    signType: payConfig.sign_type,
-                    paySign: payConfig.pay_sign,
+                my.tradePay({
+                    tradeNO: payConfig.prepay_id,
                     success: (res) => {
-                        app.globalData.showToast('支付成功');
-                        setTimeout(() => {
-                            sheep.$router.go('/pages/index/index');
-                        }, 1000);
-                    },
-                    fail: (err) => {
-                        if (err.errMsg === 'requestPayment:fail cancel') {
+                        console.log(res, 'res');
+                        if (res.resultCode == 6001) {
                             uni.request({
-                                url: app.globalData.data.request_url + 'system/mqtt/cancel?storeId=' + this.storeId,
-                                method: 'POST',
+                                url: app.globalData.data.request_url + `system/mqtt/sendMessage?storeId=${this.storeId}&msg="顾客取消支付"`,
+                                method: 'GET',
                                 dataType: 'json',
                             });
                             app.globalData.showToast('支付已手动取消');
-                        } else {
-                            app.globalData.showToast('支付失败');
+                            return;
                         }
+                        if (res.resultCode == 9000) {
+                            app.globalData.showToast('支付成功');
+                            setTimeout(() => {
+                                app.globalData.url_open('/pages/index/index');
+                            }, 1000);
+                            return;
+                        }
+                        app.globalData.showToast('支付失败');
                     },
                 });
             },
