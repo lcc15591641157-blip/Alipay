@@ -123,11 +123,12 @@
                         this.pay(res);
                     },
                     fail: (res) => {
-                        app.globalData.showToast(res.msg);
+                        app.globalData.showToast(res.data.msg);
                     },
                 });
             },
             pay(res) {
+							let than = this ;
                 // 提交请求
                 if (res.data.code === 500) {
                     app.globalData.showToast('支付失败');
@@ -135,27 +136,30 @@
                 }
                 // 调用微信小程序支付
                 const payConfig = JSON.parse(res.data.data);
-                // 拉卡拉
-                my.tradePay({
-                    tradeNO: payConfig.prepay_id,
-                    success: (res) => {
-                        console.log(res, 'res');
-                        if (res.resultCode == 6001) {
-                            uni.request({
-                                url: app.globalData.data.request_url + `system/mqtt/sendMessage?storeId=${this.storeId}&msg="顾客取消支付"`,
-                                method: 'GET',
-                                dataType: 'json',
-                            });
-                            app.globalData.showToast('支付已手动取消');
-                            return;
-                        }
-                        if (res.resultCode == 9000) {
-                            app.globalData.showToast('支付成功');
-                            setTimeout(() => {
-                                app.globalData.url_open('/pages/index/index');
-                            }, 1000);
-                            return;
-                        }
+                // 调用 uni.requestPayment 发起支付
+                uni.requestPayment({
+                    provider: 'alipay', // 指定支付方式为支付宝
+                    orderInfo: payConfig.prepay_id, // 支付宝订单信息字符串
+
+                    // 支付成功回调
+                    success: function (res) {
+                        console.log('支付成功', res);
+												if(res.resultCode==6001){
+													app.globalData.showToast('用户取消支付');
+													uni.request({
+															url: app.globalData.data.request_url + `app-api/system/mqtt/sendMessage?storeId=${than.storeId}&msg="顾客取消支付"`,
+															method: 'GET',
+															dataType: 'json',
+													});
+													return;
+												}
+												if(res.resultCode==9000){
+													uni.showToast({
+													    title: '支付成功',
+													    icon: 'success',
+													});
+													return;
+												}
                         app.globalData.showToast('支付失败');
                     },
                 });
