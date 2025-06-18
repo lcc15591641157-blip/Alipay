@@ -8,7 +8,7 @@
             <view class="title"> 支付金额</view>
             <view class="input_box">
                 <text class="icon">¥</text>
-                <input type="number" class="input" placeholder-style="font-weight: 400;font-size: 32rpx;" autocomplete="off" focus placeholder="请输入金额" name="verify" :value="price" @input="search_input_blur_event" />
+                <input type="digit" class="input" placeholder-style="font-weight: 400;font-size: 32rpx;" autocomplete="off" focus placeholder="请输入金额" name="verify" :value="price" @input="search_input_blur_event" />
             </view>
             <view class="but" type="default" @click="onConfirm">付款</view>
         </view>
