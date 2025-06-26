@@ -111,7 +111,8 @@
                 let obj = {
                     openId: this.openId,
                     appType: 'ALIPAY',
-                    price: this.price * 100,
+                    price: this.price * 1,
+                    oldPrice: this.price * 1,
                     storeId: this.storeId,
                 };
                 uni.request({
