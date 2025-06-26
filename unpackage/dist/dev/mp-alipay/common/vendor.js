@@ -1030,7 +1030,8 @@ var protocols = {
         fromArgs.header = {};
       }
       var headers = {
-        'content-type': 'application/json'
+        'content-type': 'application/json',
+        'tenant-id': 1,
       };
       Object.keys(fromArgs.header).forEach(function (key) {
         headers[key.toLocaleLowerCase()] = fromArgs.header[key];
@@ -25689,12 +25690,6 @@ var _default = {
     "backgroundColor": "transparent",
     "list": [{
       "pagePath": "pages/index/index"
-    }, {
-      "pagePath": "pages/goods-category/goods-category"
-    }, {
-      "pagePath": "pages/cart/cart"
-    }, {
-      "pagePath": "pages/user/user"
     }]
   }
 };
