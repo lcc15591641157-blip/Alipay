@@ -26,6 +26,7 @@
                 addresstxt: '',
                 openId: '',
                 price: '',
+                equipmentNo: ''
             };
         },
 
@@ -42,10 +43,14 @@
                         method: 'POST',
                         data: { code: authCode },
                         dataType: 'json',
+												header:{
+													'tenant-id':1
+												},
                         success: (res) => {
                             than.setData({
                                 openId: res.data.data,
                             });
+                            this.init();
                         },
                         fail: () => {},
                     });
@@ -56,7 +61,7 @@
             });
         },
         onShow() {
-            this.init();
+            
         },
 
         methods: {
@@ -66,17 +71,37 @@
                 console.log(q);
                 if (q) {
                     let data = q.split('?')[1]; // 参数
-                    let data2 = data.split('-'); //
-                    let MerchantStrs = data2[2].split('+');
-                    let addressStrs = data2[3].split('+');
-                    let Merchanttxt = this.utf8ArrayToString(new Uint8Array(MerchantStrs));
-                    let addresstxt = this.utf8ArrayToString(new Uint8Array(addressStrs));
-                    this.storeId = data2[0];
-                    this.userId = data2[1];
-                    this.Merchanttxt = Merchanttxt;
-                    this.addresstxt = addresstxt;
+                    this.equipmentNo = data;
+                    // let data2 = data.split('-'); //
+                    // let MerchantStrs = data2[2].split('+');
+                    // let addressStrs = data2[3].split('+');
+                    // let Merchanttxt = this.utf8ArrayToString(new Uint8Array(MerchantStrs));
+                    // let addresstxt = this.utf8ArrayToString(new Uint8Array(addressStrs));
+                    // this.storeId = data2[0];
+                    // this.userId = data2[1];
+                    // this.Merchanttxt = Merchanttxt;
+                    // this.addresstxt = addresstxt;
+                    uni.request({
+                        url: app.globalData.data.request_url + 'app-api/system/store-info/getStoreInfoByNo',
+                        method: 'GET',
+                        data: { equipmentNo: this.equipmentNo },
+                        dataType: 'json',
+                        header:{
+                            'tenant-id':1
+                        },
+                        success: (res) => {
+                            this.setData({
+                                storeId : res.data.data.id,
+                                Merchanttxt : res.data.data.storeName,
+                                addresstxt : res.data.data.address,
+                            });
+                        },
+                        fail: () => {},
+                    });
+                    
                 }
             },
+
             // 手动实现的UTF-8解码函数
             utf8ArrayToString(uint8Array) {
                 let result = '';
@@ -120,6 +145,9 @@
                     method: 'POST',
                     data: { ...obj },
                     dataType: 'json',
+										header:{
+											'tenant-id':1
+										},
                     success: (res) => {
                         this.pay(res);
                     },
@@ -141,7 +169,6 @@
                 uni.requestPayment({
                     provider: 'alipay', // 指定支付方式为支付宝
                     orderInfo: payConfig.prepay_id, // 支付宝订单信息字符串
-
                     // 支付成功回调
                     success: function (res) {
                         console.log('支付成功', res);
@@ -151,6 +178,9 @@
 															url: app.globalData.data.request_url + `app-api/system/mqtt/sendMessage?storeId=${than.storeId}&msg="顾客取消支付"`,
 															method: 'GET',
 															dataType: 'json',
+															header:{
+																'tenant-id':1
+															},
 													});
 													return;
 												}
